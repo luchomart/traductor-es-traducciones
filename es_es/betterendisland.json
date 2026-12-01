@@ -1,0 +1,15 @@
+{
+ "revisadas": {},
+ "ia": {
+  "Play Bell Sound": "Reproducir sonido de campana",
+  "Respawn Central Tower on Resummon": "Regenerar torre central al re-invocar",
+  "Spawn Central Tower Initially": "Generar torre central inicialmente",
+  "Spawn Vanilla End Gateways": "Generar puertas del End vanilla",
+  "Whether the Ender Dragon drops an egg every time it's defeated": "Si el Enderdragón deja caer un Huevo cada vez que es derrotado",
+  "Whether the bell sound should play before the Ender Dragon is summoned for the first time and during re-summonings": "Si el sonido de la Campana debe reproducirse antes de que se invoque por primera vez al Enderdragón y durante las re-invocaciones",
+  "Whether the central tower should respawn in the End when the Ender Dragon is re-summoned": "Si la torre central debe reaparecer en el End cuando se re-invoca al Enderdragón",
+  "Whether the central tower should spawn in the End when the world is first generated": "Si la torre central debe generarse en el End cuando el mundo se crea por primera vez",
+  "Whether the vanilla End Gateways should spawn in the End instead of the revamped gateways": "Si las puertas del End vanilla deben generarse en el End en lugar de las puertas renovadas",
+  "Whether the vanilla obsidian platform should spawn in the End instead of the revamped platform": "Si la plataforma de obsidiana vanilla debe generarse en el End en lugar de la plataforma renovada"
+ }
+}

@@ -1,0 +1,13 @@
+{
+ "revisadas": {},
+ "ia": {
+  "Current shader pack contains broken shaders, expect graphical issues": "El paquete de shaders actual contiene shaders rotos, espera problemas gráficos",
+  "Fallback mode is now enabled. Here be dragons !": "El modo de reserva ahora está activado. ¡Allí hay dragones!",
+  "Incompatible shader pack alert is disabled": "Alerta de paquete de shaders incompatible está desactivada",
+  "Incompatible shader pack alert is enabled": "Alerta de paquete de shaders incompatible está activada",
+  "Incompatible shader pack alert is now disabled": "La alerta de paquete de shaders incompatible ahora está desactivada",
+  "Incompatible shader pack alert is now enabled": "La alerta de paquete de shaders incompatible ahora está activada",
+  "You may request Colorwheel support to the shader pack developer. You may also enable the %1$s for fully automatic support. There WILL BE graphical issues and extensive support WON'T be provided.": "Puedes solicitar soporte de Colorwheel al desarrollador del paquete de shaders. También puedes activar el %1$s para soporte totalmente automático. HABRÁ problemas gráficos y NO se proporcionará soporte extenso.",
+  "You should select %1$s in the Shader Packs menu instead": "Deberías seleccionar %1$s en el menú de paquetes de shaders"
+ }
+}

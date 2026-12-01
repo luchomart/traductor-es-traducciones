@@ -1,0 +1,14 @@
+{
+ "revisadas": {},
+ "ia": {
+  "Choose file": "Seleccionar archivo",
+  "Configure Hot Reload": "Configurar recarga en caliente",
+  "Edit as text": "Editar como texto",
+  "Edit with slider": "Editar con control deslizante",
+  "Save": "Guardar",
+  "Search...": "Buscar...",
+  "Sections": "Secciones",
+  "Some changes you made require a restart to apply": "Algunos cambios que has hecho requieren reiniciar para aplicarlos",
+  "Unset": "Desestablecer"
+ }
+}

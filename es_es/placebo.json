@@ -1,0 +1,11 @@
+{
+ "revisadas": {},
+ "ia": {
+  "%s was not found.": "No se encontró %s.",
+  "An error occured during the serialization process.": "Se produjo un error durante el proceso de serialización.",
+  "Placebo": "Placebo",
+  "Saved %s to %s.": "Se guardó %s en %s.",
+  "Toggle Supporter Trails": "Alternar rastros de patrocinador",
+  "Toggle Supporter Wings": "Alternar alas de patrocinador"
+ }
+}

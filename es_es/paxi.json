@@ -1,0 +1,8 @@
+{
+ "revisadas": {},
+ "ia": {
+  "Load from base 'datapacks' directory": "Cargar desde el directorio base de \"datapacks\"",
+  "Paxi": "Paxi",
+  "Whether Paxi should also force-load all data packs placed in the 'datapacks' folder in the base Minecraft folder. This is for compatibility with CurseForge's new data pack system.": "Si Paxi también debe cargar a la fuerza todos los paquetes de datos colocados en la carpeta \"datapacks\" de la carpeta base de Minecraft. Esto es para compatibilidad con el nuevo sistema de paquetes de datos de CurseForge."
+ }
+}

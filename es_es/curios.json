@@ -1,0 +1,10 @@
+{
+ "revisadas": {},
+ "ia": {
+  "%s %s Slot": "%s %s ranura",
+  "%s %s Slots": "%s %s ranuras",
+  "+%s %s Slot": "+%s %s ranura",
+  "Curios Networking Failure": "Fallo en la red de Curios",
+  "Inactive Slot": "Ranura inactiva"
+ }
+}

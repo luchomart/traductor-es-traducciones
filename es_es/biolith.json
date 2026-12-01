@@ -1,0 +1,24 @@
+{
+ "revisadas": {},
+ "ia": {
+  "(none)": "(ninguno)",
+  "Caller is non-player; please provide an entity or position.": "El llamador no es un jugador; por favor proporciona una entidad o posición.",
+  "Command options:\n  §9/biolith help§r - Biolith command info\n  §9/biolith describe§r - Biome and noise info": "Opciones del comando:\n  §9/biolith help§r - Información del comando Biolith\n  §9/biolith describe§r - Información del bioma y ruido",
+  "Moderner Beta biome: ": "Bioma Moderner Beta: ",
+  "Overworld": "Superficie",
+  "Replacement biome: ": "Bioma de reemplazo: ",
+  "Sub-biome selected: ": "Subbioma seleccionado: ",
+  "Target dimension is not modified by Biolith.": "La dimensión objetivo no está modificada por Biolith.",
+  "TerraBlender biome: ": "Bioma TerraBlender: ",
+  "Terraformers' world generation utilities": "Utilidades de generación de mundo de Terraformers",
+  "The End": "El End",
+  "The Nether": "El Nether",
+  "Vanilla/data biome: ": "Bioma vanilla/datos: ",
+  "biome values": "valores de bioma",
+  "nearest: ": "más cercano: ",
+  "scale": "escala",
+  "§6(Try \"§9/biolith help§6\" for command info...)": "§6(Intenta \"§9/biolith help§6\" para obtener información del comando...)",
+  "§9/biolith describe [at (<entity>|<position>)]§r - Information about noise and biome selection": "§9/biolith describe [at (<entity>|<position>)]§r - Información sobre el ruido y la selección de bioma",
+  "§eThere is no help for the specified command.": "§eNo hay ayuda para el comando especificado."
+ }
+}
