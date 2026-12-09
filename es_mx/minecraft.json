@@ -17,6 +17,7 @@
   "Caves": "Cuevas",
   "Caves of Chaos": "Cuevas del caos",
   "Center Height": "Altura central",
+  "Common": "Común",
   "Connection closed": "Conexión cerrada",
   "Converting world": "Convirtiendo mundo",
   "Coordinate Scale": "Escala de coordenadas",
@@ -31,6 +32,7 @@
   "Drought": "Sequía",
   "Dungeon Count": "Cantidad de calabozos",
   "Dungeons": "Mazmorras",
+  "Epic": "Épico",
   "Extra Advanced Settings (Expert Users Only!)": "Configuración extra avanzada (¡solo usuarios expertos!)",
   "Failed to log in": "Error al iniciar sesión",
   "Generating world": "Generando mundo",
@@ -68,6 +70,7 @@
   "Previous Page": "Página anterior",
   "Quitting": "Saliendo",
   "Randomize": "Aleatorio",
+  "Rare": "Raro",
   "Ravines": "Barrancos",
   "Realms could not be opened right now, please try again later": "No se pudo abrir Realms en este momento, inténtalo de nuevo más tarde",
   "Respawning": "Reapareciendo",
@@ -85,6 +88,7 @@
   "Trader's current level": "Nivel actual del comerciante",
   "Trader's next level": "Siguiente nivel del comerciante",
   "Treasure Fished": "Tesoros pescados",
+  "Uncommon": "Poco común",
   "Upper Limit Scale": "Escala del límite superior",
   "Use \"@a\" to target all players": "Usa \"@a\" para seleccionar a todos los jugadores",
   "Use \"@e\" to target all entities": "Usa \"@e\" para seleccionar a todas las entidades",
@@ -98,6 +102,8 @@
   "Water Lakes": "Lagos de agua",
   "Water World": "Mundo de agua",
   "Woodland Mansions": "Mansiones del bosque",
-  "settings and cannot be undone.": "actual y no se puede deshacer."
+  "settings and cannot be undone.": "actual y no se puede deshacer.",
+  "§7Berries pop": "§7Las bayas estallan",
+  "§bDefault": "§bDefault"
  }
 }

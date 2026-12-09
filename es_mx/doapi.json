@@ -1,0 +1,25 @@
+{
+ "revisadas": {},
+ "ia": {
+  "Booze Ambient": "Ambiente de bebida alcohólica",
+  "Booze Attack": "Ataque de bebida alcohólica",
+  "Booze Dying": "Muerte de bebida alcohólica",
+  "Booze Hurt": "Daño de bebida alcohólica",
+  "Breath": "Respiración",
+  "Brewstation Hum": "Ruido de estación de cocción",
+  "Closing Cabinet": "Cerrando armario",
+  "Closing Drawer": "Cerrando cajonera",
+  "Completionist Banner": "Bandera completista",
+  "Completionist Wall Banner": "Pared de bandera completista",
+  "Cutting Cake": "Cortando pastel",
+  "Opening Cabinet": "Abriendo armario",
+  "Opening Drawer": "Abriendo cajonera",
+  "Oven Crackling": "Chispas del horno",
+  "Popping Bubbles": "Burbujeo",
+  "Ringing Dinner Bell": "Campana de cena",
+  "Ticking Timer": "Reloj tictac",
+  "Typing Typewriter": "Escribiendo",
+  "Whistling Whistle": "Silbato sonando",
+  "built-in: %s": "built-in: %s"
+ }
+}
