@@ -1,0 +1,21 @@
+{
+ "revisadas": {},
+ "ia": {
+  "%s Block(s)": "%s Bloque(s)",
+  "Add Group": "Agregar grupo",
+  "Block": "Bloque",
+  "Blocks": "Bloques",
+  "Blocktag": "Etiqueta de bloque",
+  "Content": "Contenido",
+  "Do you want to save your changes?": "¿Desea guardar sus cambios?",
+  "Enabled": "Habilitado",
+  "Item": "Ítem",
+  "Itemtag": "Etiqueta de ítem",
+  "Okay": "Aceptar",
+  "Open Permissions": "Abrir permisos",
+  "Recent ingredients:": "Ingredientes recientes:",
+  "Stack": "Pila",
+  "pitch": "pitch",
+  "volume": "volume"
+ }
+}
