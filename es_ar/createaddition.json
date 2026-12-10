@@ -20,7 +20,7 @@
   "Configure an input connector": "Configurá un conector de entrada",
   "Connected with _high current wires_.": "Se conecta con _cables de corriente alta_.",
   "Connected with _low current wires_.": "Se conecta con _cables de corriente baja_.",
-  "Connects _Forge Energy_ compatible blocks with _wires_ to transfer _⚡_, provides light when receiving power.": "Conecta bloques compatibles con _Forge Energy_ mediante _cables_ para transferir _⚡_, emite luz al recibir poder.",
+  "Connects _Forge Energy_ compatible blocks with _wires_ to transfer _⚡_, provides light when receiving power.": "Conecta bloques compatibles con _Forge Energy_ mediante _cables_ para transferir _⚡_, emite luz al recibir energía.",
   "Connects _Forge Energy_ compatible blocks with _wires_ to transfer _⚡_.": "Conecta bloques compatibles con _Forge Energy_ mediante _cables_ para transferir _⚡_.",
   "Connects to _high current connectors_.": "Se conecta a _conectores de alta corriente_.",
   "Connects to _low current connectors_.": "Se conecta a _conectores de baja corriente_.",

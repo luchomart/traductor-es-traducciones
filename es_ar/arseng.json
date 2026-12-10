@@ -20,7 +20,7 @@
   "ME Source Jar": "Tarro de fuente ME",
   "ME Source P2P Tunnel": "Túnel P2P de fuente ME",
   "ME Spell P2P Tunnel": "Túnel P2P de hechizos ME",
-  "The ME Source Converter converts source into AE energy. Attach it to an ME network and feed it source with a relay in order to power the network itself simply using source.": "El Conversor de fuente ME convierte fuente en energía AE. Conectalo a una red ME y alimentalo con fuente usando un relé para darle poder a la red simplemente usando fuente.",
+  "The ME Source Converter converts source into AE energy. Attach it to an ME network and feed it source with a relay in order to power the network itself simply using source.": "El Conversor de fuente ME convierte fuente en energía AE. Conectalo a una red ME y alimentalo con fuente usando un relé para alimentar la red simplemente usando fuente.",
   "The Source Converter comes in both block and cable part form.": "El Conversor de fuente viene tanto en forma de bloque como de parte de cable."
  }
 }
