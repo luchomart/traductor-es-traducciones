@@ -1,6 +1,11 @@
 {
  "revisadas": {},
  "ia": {
+  "取景器": "Visor",
+  "图片磁带": "Cinta de imagen",
+  "电视": "Televisor",
+  "磁带盒": "Cinta",
+  "空磁带盒": "Cinta vacía",
   "音乐唱片": "Disco musical"
  }
 }

@@ -1,6 +1,21 @@
 {
  "revisadas": {},
  "ia": {
-  "星宝石兽跑轮": "Rueda de Starbuncle"
+  "Ars Creo使得法术炮塔和魔源罐等新生魔艺方块在动态结构上有了特殊功能。基础法术炮塔：在与其交互时施法。定时法术炮塔：每段施法间隔进行一次施法。附魔法术炮塔：每经过一格进行一次施法。魔源罐：其中魔源可被法术炮塔抽取。": "Ars Creo permite que los bloques de la nueva magia, como las torretas de hechizos y los tanques de fuente, tengan funciones especiales en estructuras dinámicas. Torreta de hechizos básica: lanza hechizos al interactuar con ella. Torreta de hechizos con temporizador: lanza un hechizo cada intervalo. Torreta de hechizos: lanza un hechizo cada vez que pasa por una casilla. Tanque de fuente: la fuente dentro puede ser extraída por las torretas de hechizos.",
+  "Ars Creo：显示链接器": "Ars Creo: Mostrar enlazador",
+  "Ars Creo：流体储罐": "Ars Creo: Tanque de fluidos",
+  "产生机械动力的旋转力。在其前方放置金块以增加转速。": "Genera energía mecánica. Coloca lingotes de oro frente a él para aumentar la velocidad. ",
+  "可借助管道将药水存入机械动力的流体储罐，也可在不同储罐间转移药水。": "Se pueden almacenar pociones en el tanque de fluidos de la energía mecánica mediante tuberías, y también se pueden transferir pociones entre diferentes tanques.",
+  "星宝石兽跑轮": "Rueda de Starbuncle",
+  "显示炮塔信息": "Mostrar información de la torreta",
+  "显示链接器可链接至魔源罐，以在翻牌显示器上显示罐内的魔源量；也可链接至法术炮塔，以显示其中抄有的法术。": "El enlazador puede conectarse a un tanque de fuente para mostrar la cantidad de fuente en el tanque en la pantalla de volteo; también puede conectarse a una torreta de hechizos para mostrar los hechizos que contiene.",
+  "显示魔源信息": "Mostrar información de la fuente",
+  "法术": "Hechizo",
+  "法术未设定。": "No se ha establecido ningún hechizo.",
+  "法术炮塔": "Torreta mágica",
+  "法术：%s": "Hechizo: %s",
+  "空间不足以": "No hay suficiente espacio para",
+  "魔源量": "Cantidad de fuente",
+  "魔源：%s": "Fuente: %s"
  }
 }

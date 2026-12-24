@@ -1,6 +1,8 @@
 {
  "revisadas": {},
  "ia": {
+  "Chinese CN": "Chino CN",
+  "ZY": "ZY",
   "光亮品红色纯色方块": "Bloque de color brillante magenta",
   "光亮品红色纯色方块压力板": "Placa de presión de bloque magenta brillante",
   "光亮品红色纯色方块台阶": "Bloque de losa magenta brillante",
@@ -144,6 +146,7 @@
   "哑光黄色纯色方块台阶": "Loseta de lana amarilla",
   "哑光黄色纯色方块按钮": "Botón de bloque de lana amarilla mate",
   "哑光黄色纯色方块楼梯": "Escalera de lana amarilla mate",
-  "哑光黄色边框纯色方块": "Bloque de lana amarilla mate con borde"
+  "哑光黄色边框纯色方块": "Bloque de lana amarilla mate con borde",
+  "纯色方块：再凿版": "Bloques de color puro: versión re-tallada"
  }
 }

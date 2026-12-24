@@ -23,6 +23,18 @@
   "Smooth animations with easing functions": "Animaciones suaves con funciones de aceleración",
   "Smooth chapter panel opening animation": "Animación suave de apertura del panel de capítulos",
   "Smooth zooming in and out of the quest panel": "Zoom suave al acercar y alejar el panel de misiones",
-  "Unknown entity: %s": "Entidad desconocida: %s"
+  "Unknown entity: %s": "Entidad desconocida: %s",
+  "一些任务系统增强": "Mejoras para el sistema de misiones",
+  "任务悬停发光不透明度（0-255）": "Opacidad del resplandor al pasar el ratón por encima de las misiones (0-255)",
+  "任务界面的着色器背景": "Fondo con sombreado para la interfaz de misiones",
+  "任务面板出现动画": "Animación de aparición del panel de misiones",
+  "任务面板缩放（放大/缩小）平滑动画": "Animación suave al escalar (acercar/alejar) el panel de misiones",
+  "使用缓动函数的平滑动画": "Animaciones suaves que utilizan funciones de suavizado",
+  "外观设置": "Configuración de apariencia",
+  "按钮悬停发光不透明度（0-255）": "Opacidad del resplandor al pasar el ratón por encima de los botones (0-255)",
+  "特定动画设置": "Configuración de animaciones",
+  "章节面板打开的平滑动画": "Animación suave al abrir el panel de capítulos",
+  "鼠标悬停在任务上时的动画": "Animación al pasar el ratón por encima de una misión",
+  "鼠标悬停在面板按钮上时的动画": "Animación al pasar el ratón por encima de los botones del panel"
  }
 }

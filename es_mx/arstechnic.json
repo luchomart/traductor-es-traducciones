@@ -1,7 +1,12 @@
 {
  "revisadas": {},
  "ia": {
+  "Ars Technic": "Ars Technic",
+  "产能": "Generador de glifos",
+  "可为需要RF能量的物品充能，支持“强化”修饰。": "Puede cargar objetos que requieran energía RF, y soporta el modificador \"Reforzado\".",
   "机械之精华": "Esencia mecánica",
+  "能够破坏任意方块（基岩不可）并送入物品栏。": "Puede destruir cualquier bloque (excepto el lecho de roca) y enviarlo al inventario.",
+  "铲运": "Niveladora de glifos",
   "魔力产能器": "Generador de maná",
   "魔力编织器": "Fabricador de maná"
  }

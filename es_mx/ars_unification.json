@@ -1,0 +1,14 @@
+{
+ "revisadas": {},
+ "ia": {
+  "“剪切”会尝试加工附近的物品。": "La función \"Cortar\" intentará procesar los objetos cercanos.",
+  "“压扁”会尝试加工附近的物品。": "La función \"Aplanar\" intentará procesar los objetos cercanos.",
+  "剪切之魔符": "Glifo de corte",
+  "压扁之魔符": "Glifo de aplanamiento",
+  "增加“剪切”加工物品的搜寻半径。": "Aumenta el radio de búsqueda de los objetos a procesar con la función \"Cortar\".",
+  "增加“剪切”加工的物品数。": "Aumenta la cantidad de objetos procesados con la función \"Cortar\".",
+  "增加“压扁”加工物品的搜寻半径。": "Aumenta el radio de búsqueda de los objetos a procesar con la función \"Aplanar\".",
+  "增加“压扁”加工的物品数。": "Aumenta la cantidad de objetos procesados con la función \"Aplanar\".",
+  "此配方需要用“%s”增强魔符。": "Esta receta requiere que el glifo sea mejorado con \"%s\"."
+ }
+}

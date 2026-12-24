@@ -74,6 +74,7 @@
   "Vein mining tool damage multiplier": "Multiplicador de daño de herramienta para Minería de vetas",
   "Villager trading": "Comercio con aldeanos",
   "You need the §3Vein Mining §fenchantment on your tool to vein mine.": "Necesitas el encantamiento §3Minería de vetas §f en tu herramienta para usar Minería de vetas.",
-  "Your vein mining configuration does not use key bindings.": "Tu configuración de Minería de vetas no utiliza asignaciones de teclas."
+  "Your vein mining configuration does not use key bindings.": "Tu configuración de Minería de vetas no utiliza asignaciones de teclas.",
+  "连锁挖掘": "minado en cadena"
  }
 }

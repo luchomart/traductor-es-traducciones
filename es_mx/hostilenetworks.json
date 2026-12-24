@@ -1,0 +1,18 @@
+{
+ "revisadas": {},
+ "ia": {
+  "%s数据模型": "Modelo de datos %s",
+  "%s预测产物": "Producto de predicción %s",
+  "制造指令单": "Directiva de fabricación",
+  "基础": "Básico",
+  "战利品制造器": "Fabricador de botín",
+  "模拟室": "Cámara de simulación",
+  "空白数据模型": "Modelo de datos en blanco",
+  "等级：%s": "Nivel: %s",
+  "通用下界预测产物": "Producto de predicción del Inframundo",
+  "通用主世界预测产物": "Producto de predicción del Mundo Superior",
+  "通用暮色预测产物": "Producto de predicción del Crepúsculo",
+  "通用末地预测产物": "Producto de predicción del Fin",
+  "预测矩阵": "Matriz de predicción"
+ }
+}

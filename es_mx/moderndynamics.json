@@ -1,6 +1,27 @@
 {
  "revisadas": {},
  "ia": {
-  "扳手": "Llave inglesa"
+  "中压EU线缆": "Cable EU de tensión media",
+  "低压EU线缆": "Cable EU de baja tensión",
+  "升级槽": "Ranura de mejora",
+  "启用": "Activado",
+  "扳手": "Llave inglesa",
+  "抑制器": "Inhibidor",
+  "拉取器": "Atractor",
+  "提取器": "Extractor",
+  "机器延展器": "Extensor de máquina",
+  "模组": "Mods",
+  "流体管道": "Tubería de fluidos",
+  "物品管道": "Tubería de ítems",
+  "白名单": "Lista blanca",
+  "禁用": "Desactivado",
+  "耐久度": "Durabilidad",
+  "调试工具": "Herramienta de depuración",
+  "超导EU线缆": "Cable EU superconductor",
+  "超高压EU线缆": "Cable EU de muy alta tensión",
+  "过滤器": "Filtro",
+  "随机": "Aleatorio",
+  "高压EU线缆": "Cable EU de alta tensión",
+  "黑名单": "Lista negra"
  }
 }

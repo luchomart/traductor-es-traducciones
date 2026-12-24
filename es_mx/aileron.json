@@ -1,7 +1,33 @@
 {
  "revisadas": {},
  "ia": {
+  "仅视效": "Solo efecto visual",
+  "侧翅（Aileron）": "Alerones",
+  "侧翅（Aileron）配置": "Configuración de Aileron",
   "储烟": "Almacenador de humo",
-  "凌云": "Navegador de nubes"
+  "储烟可在空中蓄能": "El Smokestack puede recargarse en el aire",
+  "储烟容量": "Capacidad de Smokestack",
+  "储烟推进": "Impulso de chimenea",
+  "储烟蓄能所需刻数": "Ticks necesarios para recargar el Smokestack",
+  "允许鞘翅存储来自营火的动力以备后用。": "Permite que las alas almacenen energía de las hogueras para usarla más tarde.",
+  "凌云": "Navegador de nubes",
+  "凌云云层高度": "Altura de la capa de nubes de Cloudskipper",
+  "凌云速度乘数": "Multiplicador de velocidad de Cloudskipper",
+  "凌云阻力": "Resistencia de Cloudskipper",
+  "在云层之上时鞘翅所受水平阻力减小。": "Reduce la resistencia horizontal de las alas cuando estás sobre las nubes.",
+  "基础推动力度": "Fuerza base de empuje",
+  "推动玩家": "Empujar jugadores",
+  "最大推动力度": "Fuerza máxima de empuje",
+  "正常": "Normal",
+  "烟花火箭行为": "Comportamiento del cohete",
+  "禁用": "Desactivado",
+  "营火": "Hogueras",
+  "视角倾斜倍率": "Escala de inclinación de la cámara",
+  "视角倾斜速度": "Velocidad de inclinación de la cámara",
+  "视角设定": "Ajustes de la cámara",
+  "转向时倾斜视角": "Inclinar la cámara al girar",
+  "通用改动": "Cambios generales",
+  "鞘翅": "Alas",
+  "魔咒": "Encantamientos"
  }
 }

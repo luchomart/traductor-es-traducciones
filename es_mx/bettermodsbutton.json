@@ -1,6 +1,7 @@
 {
  "revisadas": {},
  "ia": {
-  "(%s Loaded)": "(%s cargados)"
+  "(%s Loaded)": "(%s cargados)",
+  "（已加载%s个）": "(Se han cargado %s)"
  }
 }

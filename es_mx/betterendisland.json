@@ -1,7 +1,12 @@
 {
  "revisadas": {},
  "ia": {
+  "Whether the Ender Dragon drops an egg every time it's defeated": "Si el Enderdragón debe dejar caer un huevo cada vez que sea derrotado",
   "Whether the Ender Dragon drops an egg when every time it's defeated": "Si el Enderdragón suelta un huevo cada vez que es derrotado",
+  "Whether the bell sound should play before the Ender Dragon is summoned for the first time and during re-summonings": "Si se debe reproducir el sonido de la campana antes de que se invoque al Enderdragón por primera vez y durante las re-invocaciones",
+  "Whether the central tower should respawn in the End when the Ender Dragon is re-summoned": "Si la torre central debe reaparecer en el End cuando se re-invoca al Enderdragón",
+  "Whether the central tower should spawn in the End when the world is first generated": "Si la torre central debe aparecer en el End cuando se genera el mundo por primera vez",
+  "Whether the vanilla End Gateways should spawn in the End instead of the revamped gateways": "Si se deben generar las compuertas del End originales en lugar de las compuertas rediseñadas",
   "Whether the vanilla obsidian platform should spawn in the End instead of the revamped platform": "Si la plataforma de obsidiana original debe aparecer en el End en lugar de la plataforma renovada"
  }
 }

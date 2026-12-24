@@ -540,6 +540,8 @@
   "a-z, A-Z, 0-9, - or _, no spaces": "a-z, A-Z, 0-9, - o _, sin espacios",
   "default": "predeterminado",
   "they don't own any party-owned claims": "no tienen ninguna reclamación de grupo",
-  "you don't own any party-owned claims": "no tienes ninguna reclamación de grupo"
+  "you don't own any party-owned claims": "no tienes ninguna reclamación de grupo",
+  "取消": "Cancelar",
+  "玩家：": "Jugador:"
  }
 }

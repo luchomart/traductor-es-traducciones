@@ -2,7 +2,25 @@
  "revisadas": {},
  "ia": {
   "传送带": "Banda transportadora",
+  "传送带已重置！": "¡Cinta transportadora restablecida!",
+  "传送带已铺设！": "¡La cinta transportadora ha sido colocada!",
   "传送带支架": "Soporte de banda transportadora",
-  "传送带物品溜槽": "Conducto de banda transportadora"
+  "传送带物品溜槽": "Conducto de banda transportadora",
+  "使用物品对其按下[右键]可设置过滤器。": "Usa un objeto y haz clic derecho para establecer un filtro.",
+  "便捷传送带": "Cintas transportadoras",
+  "可使用物品点击已放置的溜槽，以为其设置过滤器。": "Puedes usar un objeto y hacer clic en una tolva ya colocada para establecer un filtro.",
+  "可用此创建任意形状和尺寸的传送带。会自动在起终点放置物品溜槽（不必持有溜槽）。": "Se puede usar para crear cintas transportadoras de cualquier forma y tamaño. Colocará automáticamente una tolva en el inicio y el final (no es necesario tener una tolva en el inventario).",
+  "按住[Ctrl]查看更多信息。": "Mantén presionada la tecla [Ctrl] para ver más información.",
+  "支持“FTB Filters”模组的智能过滤器。": "Compatible con filtros inteligentes del mod \"FTB Filters\".",
+  "未注视方块时按下[Shift]+[右键]以重置设置。": "Mantén presionadas las teclas [Shift] y haz clic derecho cuando no estés mirando el bloque para restablecer la configuración.",
+  "此途经点已被存储过。": "¡Este punto intermedio ya ha sido guardado!",
+  "溜槽被占用！": "¡La tolva está ocupada!",
+  "点击已放置的溜槽以将其设为起点或终点。点击传送带支架以加入可选的途经点。": "Haz clic en una tolva ya colocada para establecerla como punto de inicio o final. Haz clic en un soporte de cinta transportadora para agregar puntos intermedios opcionales.",
+  "物品过滤器已设置": "¡Filtro de objetos establecido!",
+  "物品过滤器已重置": "¡Filtro de objetos restablecido!",
+  "用作传送带的导向架。": "Se utiliza como soporte para las cintas transportadoras.",
+  "起点已存储！": "¡Punto de inicio guardado!",
+  "途经点已存储！": "¡Punto intermedio guardado!",
+  "需附着容器方块放置。传送带需连接至溜槽。": "Debe colocarse adyacente a un bloque contenedor. Las cintas transportadoras deben conectarse a la tolva."
  }
 }

@@ -1,0 +1,11 @@
+{
+ "revisadas": {},
+ "ia": {
+  "Caller is non-player; please provide an entity or position.": "El que ejecuta el comando no es un jugador; por favor, proporciona una entidad o posición.",
+  "Command options:\n  §9/biolith help§r - Biolith command info\n  §9/biolith describe§r - Biome and noise info": "Opciones del comando:\n  §9/biolith help§r - Información del comando Biolith\n  §9/biolith describe§r - Información sobre el bioma y el ruido",
+  "Target dimension is not modified by Biolith.": "La dimensión objetivo no está modificada por Biolith.",
+  "§6(Try \"§9/biolith help§6\" for command info...)": "§6(Prueba con \"§9/biolith help§6\" para obtener información del comando...)",
+  "§9/biolith describe [at (<entity>|<position>)]§r - Information about noise and biome selection": "§9/biolith describe [en (<entity>|<position>)]§r - Información sobre la selección de ruido y bioma",
+  "§eThere is no help for the specified command.": "§eNo hay ayuda para el comando especificado."
+ }
+}

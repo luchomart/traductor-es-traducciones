@@ -1,0 +1,13 @@
+{
+ "revisadas": {},
+ "ia": {
+  "字符串仪表": "Medidor de cadenas",
+  "整数仪表": "Medidor de enteros",
+  "整数选择器": "Selector de enteros",
+  "显示集信器": "Colector de visualización",
+  "比较仪表": "Medidor comparador",
+  "被动仪表": "Medidor pasivo",
+  "计数仪表": "Medidor contador",
+  "逻辑仪表": "Medidor lógico"
+ }
+}

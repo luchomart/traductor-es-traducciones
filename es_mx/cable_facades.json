@@ -1,6 +1,20 @@
 {
  "revisadas": {},
  "ia": {
-  "伪装方块扳手": "Llave para bloques de CableFacades"
+  "不能将方块伪装成其自身": "No se puede usar un bloque para disfrazarse de sí mismo",
+  "任意方块": "Cualquier bloque",
+  "伪装方块 - ": "Bloque de fachada - ",
+  "伪装方块 - 任意方块": "Bloque de fachada - Cualquier bloque",
+  "伪装方块 - 空": "Bloque de fachada - Vacío",
+  "伪装方块扳手": "Llave para bloques de CableFacades",
+  "伪装方块透明效果可能无法正常工作": "El efecto de transparencia del bloque de fachada podría no funcionar correctamente",
+  "伪装方块透明效果现": "El efecto de transparencia del bloque de fachada está activado",
+  "右击以切换/禁用伪装方块透明效果": "Haz clic derecho para activar/desactivar el efecto de transparencia del bloque de fachada",
+  "已启用": "Activado",
+  "已禁用": "Desactivado",
+  "当前状态：": "Estado actual:",
+  "检测到着色器：": "Se detectaron shaders:",
+  "线缆伪装方块": "Bloque de fachada de cable",
+  "该方块无法作为覆盖板（在配置文件中被禁用）": "Este bloque no puede usarse como fachada (deshabilitado en el archivo de configuración)"
  }
 }

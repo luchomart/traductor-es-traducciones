@@ -31,6 +31,10 @@
   "Tamed Damage": "Daño infligido por la criatura domesticada",
   "Tamed Resistance": "Resistencia de la criatura domesticada",
   "Toughness Shred": "Reducción de durabilidad",
-  "Trident Damage": "Daño de tridente"
+  "Trident Damage": "Daño de tridente",
+  "击退": "Empujar",
+  "治疗": "Curar",
+  "疾跑速度": "Velocidad al correr",
+  "魔法抗性": "Resistencia mágica"
  }
 }

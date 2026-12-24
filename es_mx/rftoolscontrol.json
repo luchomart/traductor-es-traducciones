@@ -1,0 +1,28 @@
+{
+ "revisadas": {},
+ "ia": {
+  "CPU核心B500": "Núcleo de CPU B500",
+  "CPU核心EX2000": "Núcleo de CPU EX2000",
+  "CPU核心S1000": "Núcleo de CPU S1000",
+  "交互屏幕模块": "Módulo de pantalla de interacción",
+  "内存条8E": "Chip de RAM 8E",
+  "变量屏幕模块": "Módulo de pantalla de variables",
+  "合成站": "Estación de fabricación",
+  "名称：": "Nombre:",
+  "基板": "Base de tarjeta",
+  "处理器": "Procesador",
+  "多用流体箱": "Tanque multifuncional",
+  "工作台": "Banco de trabajo",
+  "平板电脑（处理器）": "Tableta (procesador)",
+  "控制台屏幕模块": "Módulo de pantalla de consola",
+  "显卡": "Tarjeta gráfica",
+  "标记卡": "Tarjeta de marca",
+  "矢量图形屏幕模块": "Módulo de pantalla de arte vectorial",
+  "程序卡": "Tarjeta de programa",
+  "编程器": "Programador",
+  "网卡": "Tarjeta de red",
+  "网络标识": "Identificador de red",
+  "节点": "Nodos",
+  "高级网卡": "Tarjeta de red avanzada"
+ }
+}

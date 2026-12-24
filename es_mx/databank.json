@@ -2,6 +2,19 @@
  "revisadas": {},
  "ia": {
   "世界GUI": "Interfaz gráfica mundial",
-  "超级结构方块：保存模式": "Bloque de megaestructura: modo de guardado"
+  "兼容性": "Compatibilidad",
+  "对话树%1$s不存在": "No existe el árbol de diálogo %1$s",
+  "对话树%2$s中不存在条目%1$s": "No existe la entrada %1$s en el árbol de diálogo %2$s",
+  "已保存为%1$s": "Guardado como %1$s",
+  "已在%2$s处生成%1$s": "Se ha generado %1$s en %2$s",
+  "已成功为%1$s名玩家重新检验所有进度": "Se han vuelto a comprobar todos los avances para %1$s jugadores",
+  "已成功打开对话": "Se ha abierto el diálogo correctamente",
+  "请选择中心位置": "Selecciona la posición central",
+  "请选择第一个角落": "Selecciona la primera esquina",
+  "请选择第二个角落": "Selecciona la segunda esquina",
+  "超级结构方块：保存模式": "Bloque de megaestructura: modo de guardado",
+  "辅助功能": "Accesibilidad",
+  "边界范围已设为%1$s至%2$s": "El rango de los límites se ha establecido de %1$s a %2$s",
+  "边界重设成功": "Los límites se han restablecido correctamente"
  }
 }

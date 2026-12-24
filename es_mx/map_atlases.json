@@ -33,6 +33,11 @@
   "Type: %s": "Tipo: %s",
   "Unlocked atlas": "Atlas desbloqueado",
   "Zoom in Minimap": "Acercar minimapa",
-  "Zoom out Minimap": "Alejar minimapa"
+  "Zoom out Minimap": "Alejar minimapa",
+  "下界地图册": "Atlas del Nether",
+  "地图册": "Atlas de mapas",
+  "已锁定": "Bloqueado",
+  "末地地图册": "Atlas del Fin",
+  "类型：%s": "Tipo: %s"
  }
 }

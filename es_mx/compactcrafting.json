@@ -1,10 +1,34 @@
 {
  "revisadas": {},
  "ia": {
+  "%s处方块不具备力场实例。": "El bloque en %s no tiene una instancia de campo de fuerza.",
+  "代理器可用于借助红石信号自动化微缩力场。": "Los proyectores se pueden usar para automatizar el campo de fuerza en miniatura con señales de redstone.",
+  "分解视图": "Vista expandida",
+  "压缩合成": "Síntesis compacta",
+  "右击已放置的代理器以高亮投影仪。": "Haz clic derecho en un proyector colocado para resaltar el proyector.",
   "基座": "Base",
+  "对投影仪同时按下Shift和使用键以绑定至力场。": "Mantén presionada la tecla Shift y usa el botón de uso en el proyector para vincularlo a un campo de fuerza.",
+  "对空气同时按下Shift和使用键以断开绑定。": "Mantén presionadas las teclas Shift y de uso al mismo tiempo en el aire para desvincular.",
+  "将此物品投入微缩力场以激活合成。": "Coloca este objeto en el campo de fuerza de miniaturización para activar la síntesis.",
+  "已将代理器绑定至%s处的力场": "Se ha vinculado el proxy al campo de fuerza en %s",
+  "已找到有效配方": "Se encontró una receta válida",
+  "已断开代理器与力场的绑定": "Se ha desvinculado el proxy del campo de fuerza",
   "微缩力场代理器（匹配）": "Proxy de campo de fuerza miniaturizado (coincidencia)",
   "微缩力场代理器（重扫描）": "Proxy de campo de fuerza miniaturizado (re-escaneo)",
   "微缩力场投影仪": "Proyector de campo de fuerza miniaturizado",
-  "微缩力场投影盘": "Disco de proyección de campo de fuerza miniaturizado"
+  "微缩力场投影盘": "Disco de proyección de campo de fuerza miniaturizado",
+  "微缩合成": "Síntesis de miniaturización",
+  "整体试图": "Vista compacta",
+  "无法找到有关微缩力场的信息。": "No se pudo encontrar información sobre el campo de fuerza de miniaturización.",
+  "无配方": "No se encontró ninguna receta",
+  "显示上方截层": "Mostrar la capa superior",
+  "显示下方截层": "Mostrar la capa inferior",
+  "显示单个截层": "Mostrar una sola capa",
+  "显示所有截层": "Mostrar todas las capas",
+  "材料组件：放置于世界中。": "Componente de material: colocado en el mundo.",
+  "等待激活物品⋯⋯": "Esperando el objeto de activación...",
+  "绑定至%s处的力场": "Vinculado al campo de fuerza en %s",
+  "绑定至：%s": "Vinculado a: %s",
+  "配方：": "Recetas:"
  }
 }

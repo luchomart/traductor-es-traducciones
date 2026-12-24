@@ -1,7 +1,17 @@
 {
  "revisadas": {},
  "ia": {
+  "AE": "AE",
   "AE仓储桥接器": "Puente de conexión AE",
+  "AE仓储桥接器可让机械动力的仓储系统与应用能源（AE）相连": "El puente de almacenamiento AE permite conectar un sistema de almacenamiento de Mekanism a Aplicación de Energía (AE).",
+  "AE可以通过“自动合成”请求物品": "AE puede solicitar artículos a través de \"síntesis automática\".",
+  "为蛙港和AE仓储桥接器设置相同的地址": "Establece la misma dirección para el puente de almacenamiento de FrogFurnace y AE.",
+  "位于远端系统的物品": "Artículo ubicado en el sistema remoto",
+  "包裹地址：": "Dirección del paquete:",
+  "将仓储系统连接至应用能源": "Conecta un sistema de almacenamiento a Aplicación de Energía",
+  "放置前需先右击绑定库存网络": "Haz clic derecho antes de colocarlo para vincularlo a la red de inventario.",
+  "机械动力仓储系统物品": "Artículos del sistema de almacenamiento de Mekanism",
+  "机械动力可以请求AE系统中的物品": "Mekanism puede solicitar artículos del sistema AE.",
   "请求样板": "Solicitar plantilla"
  }
 }

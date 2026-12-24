@@ -2,8 +2,10 @@
  "revisadas": {},
  "ia": {
   "下界合金方块制造机": "Máquina de generar bloques de aleación del Nether",
+  "方块制造机": "Fabricador de bloques",
   "石质方块制造机": "Máquina de generar bloques de piedra",
   "绿宝石方块制造机": "Máquina de generar bloques de esmeralda",
+  "速度系数：%s": "Factor de velocidad: %s",
   "金质方块制造机": "Máquina de generar bloques de oro",
   "钻石方块制造机": "Máquina de generar bloques de diamante",
   "铁质方块制造机": "Máquina de generar bloques de hierro",

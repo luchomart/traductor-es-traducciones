@@ -1,7 +1,10 @@
 {
  "revisadas": {},
  "ia": {
+  "BBL的隐形光源": "Fuente de luz invisible de BBL",
   "下界合金隐形光源放置器": "Colocador de luz invisible de netherita",
+  "按住SHIFT查看更多信息": "Mantén presionada la tecla SHIFT para ver más información",
+  "放置的隐形光源亮度等级为：%s": "El nivel de brillo de la fuente de luz invisible colocada es: %s",
   "钻石隐形光源放置器": "Colocador de luz invisible de diamante",
   "铁隐形光源放置器": "Colocador de luz invisible de hierro",
   "隐形光源": "Luz invisible"

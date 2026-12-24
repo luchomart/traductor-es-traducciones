@@ -1,6 +1,14 @@
 {
  "revisadas": {},
  "ia": {
+  "§9休憩（0:30）": "§9Descanso (0:30)",
+  "§9急迫（0:10）": "§9Prisa (0:10)",
+  "§9抗性提升（0:20）": "§9Aumento de resistencia (0:20)",
+  "§9激励（0:06）": "§9Inspiración (0:06)",
+  "§9生命恢复 II（0:06）": "§9Restauración de vida II (0:06)",
+  "§9生命恢复（0:06）": "§9Restauración de vida (0:06)",
+  "§9迅捷（0:10）": "§9Velocidad (0:10)",
+  "§9饱和（0:02）": "§9Saciedad (0:02)",
   "§b音乐唱片": "§b Disco musical",
   "§e姜饼": "§eGalleta de jengibre",
   "§e姜饼人": "§eHombre de jengibre",
@@ -28,6 +36,7 @@
   "拐杖糖锄": "Azadón de bastón de caramelo",
   "拐杖糖锹": "Pala de bastón de caramelo",
   "拐杖糖镐": "Pico de bastón de caramelo",
+  "机械动力：甜食": "Mekanismo: Dulces",
   "机械动力：甜食图标": "Icono de Create: Confectionery",
   "棉花糖": "Malvavisco",
   "棉花糖棒": "Malvavisco en un palo",

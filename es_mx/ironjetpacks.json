@@ -1,0 +1,17 @@
+{
+ "revisadas": {},
+ "ia": {
+  "%s喷气背包": "%s Mochila propulsora",
+  "%s推进器": "%s Propulsor",
+  "%s电容": "%s Capacitor",
+  "%s能量电池": "%s Celda de energía",
+  "垂直速度：%s": "Velocidad vertical: %s",
+  "基础线圈": "Bobina básica",
+  "水平速度：%s": "Velocidad horizontal: %s",
+  "皮带": "Correa",
+  "等级：%s": "Nivel: %s",
+  "精英线圈": "Bobina de élite",
+  "终极线圈": "Bobina definitiva",
+  "高级线圈": "Bobina avanzada"
+ }
+}

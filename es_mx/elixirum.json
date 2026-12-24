@@ -1,8 +1,25 @@
 {
  "revisadas": {},
  "ia": {
+  "充能": "Cargar",
+  "变大": "Crecimiento",
+  "吞咽": "Tragar",
+  "喷溅型灵药": "Poción de efecto",
+  "头颅": "Craneo",
+  "女巫不死图腾": "Tótem de inmortalidad de bruja",
   "康复": "Recuperación",
+  "弹性": "Rebote",
+  "强化": "Amplificar",
+  "掷出的灵药": "Poción lanzada",
+  "泡泡": "Burbuja",
+  "灵药": "Poción",
+  "炼金师之眼": "Ojo del alquimista",
+  "玻璃": "Vidrio astillado",
+  "玻璃炼药锅": "Caldero de vidrio",
   "缩小": "Reducción",
+  "药水架": "Estante de pociones",
+  "萃液": "Extracto",
+  "隐形": "Invisibilidad",
   "高跳": "Salto alto"
  }
 }

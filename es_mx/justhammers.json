@@ -1,6 +1,35 @@
 {
  "revisadas": {},
  "ia": {
-  "Just Hammers": "Martillos justos"
+  "Just Hammers": "Martillos justos",
+  "下界合金冲击锤": "Martillo de impacto de netherita",
+  "下界合金强化冲击锤": "Martillo de impacto reforzado de netherita",
+  "下界合金强化锤": "Martillo reforzado de netherita",
+  "下界合金破坏锤": "Martillo destructor de netherita",
+  "下界合金锤": "Martillo de netherita",
+  "冲击核心": "Núcleo de impacto",
+  "强化冲击核心": "Núcleo de impacto reforzado",
+  "强化核心": "Núcleo reforzado",
+  "石冲击锤": "Martillo de impacto de piedra",
+  "石强化冲击锤": "Martillo de impacto de piedra reforzado",
+  "石强化锤": "Martillo de piedra reforzado",
+  "石破坏锤": "Martillo destructor de piedra",
+  "石锤": "Martillo de piedra",
+  "破坏核心": "Núcleo destructor",
+  "金冲击锤": "Martillo de impacto de oro",
+  "金强化冲击锤": "Martillo de impacto reforzado de oro",
+  "金强化锤": "Martillo reforzado de oro",
+  "金破坏锤": "Martillo destructor de oro",
+  "金锤": "Martillo de oro",
+  "钻石冲击锤": "Martillo de impacto de diamante",
+  "钻石强化冲击锤": "Martillo de impacto reforzado de diamante",
+  "钻石强化锤": "Martillo reforzado de diamante",
+  "钻石破坏锤": "Martillo destructor de diamante",
+  "钻石锤": "Martillo de diamante",
+  "铁冲击锤": "Martillo de impacto de hierro",
+  "铁强化冲击锤": "Martillo de impacto reforzado de hierro",
+  "铁强化锤": "Martillo reforzado de hierro",
+  "铁破坏锤": "Martillo destructor de hierro",
+  "铁锤": "Martillo de hierro"
  }
 }

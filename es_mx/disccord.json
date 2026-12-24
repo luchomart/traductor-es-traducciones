@@ -1,6 +1,8 @@
 {
  "revisadas": {},
  "ia": {
+  "客户端": "Cliente",
+  "客户端设置": "Configuración del cliente",
   "自定义唱片": "Disco personalizado"
  }
 }

@@ -1,6 +1,12 @@
 {
  "revisadas": {},
  "ia": {
-  "缩小": "Reducción"
+  "关闭": "Cerrar.",
+  "合成": "Elaborar",
+  "指南": "Guía",
+  "搜索": "Buscar",
+  "烧炼": "Fundir",
+  "缩小": "Reducción",
+  "调试": "Depuración"
  }
 }

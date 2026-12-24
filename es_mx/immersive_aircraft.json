@@ -1,6 +1,32 @@
 {
  "revisadas": {},
  "ia": {
-  "Allow mobs to automatically board aircraft by default.": "Permitir que las criaturas suban automáticamente a las aeronaves de forma predeterminada."
+  "Allow mobs to automatically board aircraft by default.": "Permitir que las criaturas suban automáticamente a las aeronaves de forma predeterminada.",
+  "下界发动机": "Motor del Nether",
+  "加固管道": "Tuberías reforzadas",
+  "升级槽": "Ranura de mejora",
+  "双翼机": "Avión biplano",
+  "发动机": "Motor",
+  "四轴飞行器": "Cuadricóptero",
+  "固定旋翼机": "Girodino",
+  "增强型螺旋桨": "Hélice mejorada",
+  "工业齿轮": "Engranajes industriales",
+  "战斗飞艇": "Dirigible de guerra",
+  "改良起落架": "Tren de aterrizaje mejorado",
+  "旋转炮": "Cañón rotatorio",
+  "望远镜": "Telescopio",
+  "机身": "Casco",
+  "机身加固板": "Refuerzo del casco",
+  "炸弹舱": "Compartimento de bombas",
+  "燃料槽": "Tanque de combustible",
+  "经济型发动机": "Motor económico",
+  "螺旋桨": "Hélice",
+  "货运飞船": "Dirigible de carga",
+  "重弩": "Ballesta pesada",
+  "钢制锅炉": "Caldera de acero",
+  "锅炉": "Caldera",
+  "陀螺仪": "Giroscopio",
+  "风帆": "Vela",
+  "飞艇": "Dirigible"
  }
 }

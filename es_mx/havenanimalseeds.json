@@ -1,0 +1,33 @@
+{
+ "revisadas": {},
+ "ia": {
+  "§7只能放置在以下方块上：%s": "§7 solo se puede colocar sobre los siguientes bloques: %s",
+  "§7只能放置在以下方块中：%s": "§7 solo se puede colocar en los siguientes bloques: %s",
+  "兔子种子": "Semilla de conejo",
+  "北极熊种子": "Semilla de oso polar",
+  "发光鱿鱼种子": "Semilla de calamar brillante",
+  "哞菇种子": "Semilla de mooshroom",
+  "嗅探兽种子": "Semilla de sniffer",
+  "山羊种子": "Semilla de cabra",
+  "村民种子": "Semilla de aldeano",
+  "海豚种子": "Semilla de delfín",
+  "海龟种子": "Semilla de tortuga",
+  "熊猫种子": "Semilla de panda",
+  "牛种子": "Semilla de vaca",
+  "狐狸种子": "Semilla de zorro",
+  "狼种子": "Semilla de lobo",
+  "猪种子": "Semilla de cerdo",
+  "猫种子": "Semilla de gato",
+  "绵羊种子": "Semilla de oveja",
+  "羊驼种子": "Semilla de llama",
+  "美西螈种子": "Semilla de ajolote",
+  "蜜蜂种子": "Semilla de abeja",
+  "豹猫种子": "Semilla de ocelote",
+  "马种子": "Semilla de caballo",
+  "驴种子": "Semilla de burro",
+  "骡种子": "Semilla de mula",
+  "鱿鱼种子": "Semilla de calamar",
+  "鸡种子": "Semilla de gallina",
+  "鹦鹉种子": "Semilla de loro"
+ }
+}

@@ -1,0 +1,26 @@
+{
+ "revisadas": {},
+ "ia": {
+  "(Requires Curios or Trinkets, currently not compatible with Accessories)": "(Requiere Curios o Trinkets, actualmente no es compatible con Accesorios)",
+  "(Trinkets only, currently not compatible with Curios or Accessories)": "(Solo para Trinkets, actualmente no es compatible con Curios o Accesorios)",
+  "Controls the vertical position of the Helium Flamingo's charge meter": "Controla la posición vertical del medidor de carga del Flamenco de Helio",
+  "How much fall damage is dealt when double jumping with the Cloud in a Bottle": "Cuántos puntos de daño por caída se infligen al realizar un doble salto con la Nube en una Botella",
+  "How much longer players wearing the Charm of Sinking can stay underwater": "Cuánto más tiempo pueden permanecer bajo el agua los jugadores que llevan el Amuleto de Hundimiento",
+  "Increases the time the wearer can stay underwater": "Aumenta el tiempo que el portador puede permanecer bajo el agua",
+  "Install Curios, Trinkets or Accessories to use this item": "Instala Curios, Trinkets o Accessories para usar este ítem",
+  "The duration in seconds the Helium Flamingo goes on cooldown for when stopping flight": "La duración en segundos que el Flamenco de Helio permanece en enfriamiento al detener el vuelo",
+  "The level of the magnetism effect that is applied by the Universal Attractor": "El nivel del efecto de magnetismo que aplica el Atractor Universal",
+  "When enabled, adds a separate slot for the Snorkel and Night Vision Goggles": "Cuando está activado, añade una ranura separada para el Tubo de Buceo y las Gafas de Visión Nocturna",
+  "When enabled, allows any artifact to be equipped in any slot": "Cuando está activado, permite que cualquier artefacto se equipe en cualquier ranura",
+  "Whether Artifacts should add slots to the Accessories menu,": "Si Artifacts debe añadir ranuras al menú de Accesorios,",
+  "Whether Artifacts should add slots to the Curios menu,": "Si Artifacts debe añadir ranuras al menú de Curios,",
+  "Whether Artifacts should add slots to the Trinket menu,": "Si Artifacts debe añadir ranuras al menú de Trinkets,",
+  "Whether it is possible to take fall damage underwater when wearing the Charm of Sinking": "Si es posible recibir daño por caída bajo el agua al llevar el Amuleto de Hundimiento",
+  "Whether the Bunny Hoppers change the player's hurt sounds": "Si las Zapatillas de Conejito modifican los sonidos de daño del jugador",
+  "Whether the Kitty Slippers change the player's hurt sounds": "Si las Pantuflas de Gatito modifican los sonidos de daño del jugador",
+  "Whether the Kitty Slippers hiss at nearby phantoms": "Si las Pantuflas de Gatito hacen un sonido al repeler a los fantasmas cercanos",
+  "Whether the Scarf of Invisibility is hidden when the wearer is invisible": "Si la Bufanda de Invisibilidad se oculta cuando el portador está invisible",
+  "Whether this item can be found in structures or drop from entities": "Si este ítem puede encontrarse en estructuras o ser obtenido de entidades",
+  "and allow artifacts to be equipped in them": "y permitir que los artefactos se equipen en ellas"
+ }
+}

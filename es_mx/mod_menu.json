@@ -1,0 +1,15 @@
+{
+ "revisadas": {},
+ "ia": {
+  "Patreon": "Patreon",
+  "作者：%s": "Autor: %s",
+  "全部": "Completo",
+  "客户端": "Cliente",
+  "已启用": "Activado",
+  "已禁用": "Desactivado",
+  "彩蛋": "Huevo teñido",
+  "打开模组文件夹": "Abrir la carpeta de mods",
+  "模组": "Mods",
+  "（已加载%s个）": "(Se han cargado %s)"
+ }
+}

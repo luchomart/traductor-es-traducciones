@@ -4,7 +4,17 @@
   "Akashic Tome": "Tomo akáshico",
   "Akashic Tome (%s)": "Tomo akáshico (%s)",
   "Shift-right click to change": "Click derecho con Shift para cambiar",
+  "Shift右击以更换": "Mantén presionada la tecla Shift y haz clic derecho para cambiar",
   "§7Hold §bSHIFT§7 for more info": "§7Mantén presionado §bSHIFT§7 para más información",
-  "阿卡什宝典": "Tomo de Akashic"
+  "§7按住§bSHIFT§7显示更多信息": "§7Mantén presionada la tecla §bSHIFT§7 para mostrar más información",
+  "允许添加所有物品": "Permitir agregar todos los objetos",
+  "模组别名": "Alias de mods",
+  "白名单名称": "Nombres en la lista blanca",
+  "白名单物品": "Objetos en la lista blanca",
+  "阿卡什宝典": "Tomo de Akashic",
+  "阿卡什宝典（%s）": "Tomo de Akashic (%s)",
+  "隐藏书的渲染": "Ocultar la representación del libro",
+  "黑名单模组": "Mods en la lista negra",
+  "黑名单物品": "Objetos en la lista negra"
  }
 }

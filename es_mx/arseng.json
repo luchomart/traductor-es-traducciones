@@ -11,11 +11,14 @@
   "4k便携魔源元件": "Celda de energía portátil de 4k",
   "64k ME魔源存储元件": "Celda de almacenamiento de energía ME de 64k",
   "64k便携魔源元件": "Celda de energía portátil de 64k",
+  "ME魔源元件可由ME魔源元件外壳制作。它们能在AE2 ME网络中存储许多罐的魔源。": "Los componentes de energía de la fuente ME se pueden fabricar con una carcasa de componente de energía de la fuente ME. Pueden almacenar muchos recipientes de energía de la fuente en una red AE2 ME.",
   "ME魔源元件外壳": "Carcasa de celda de energía ME",
   "ME魔源罐": "Contenedor de energía ME",
   "ME魔源转换器": "Aceptor de energía",
+  "ME魔源转换器能将魔源转换为AE能量。将其接至ME网络并通过中继器向其传输魔源，即可仅用魔源驱动网络。": "El convertidor de fuente ME puede convertir la energía de la fuente en energía AE. Conéctalo a una red ME y transfiere la energía de la fuente a través de un repetidor para alimentar la red solo con energía de la fuente.",
   "创造型ME魔源存储元件": "Celda de energía creativa ME",
   "法术P2P通道": "Túnel P2P mágico",
-  "魔源P2P通道": "Túnel P2P de energía"
+  "魔源P2P通道": "Túnel P2P de energía",
+  "魔源转换器有方块和线缆部件两种形态。": "El convertidor de fuente tiene dos formas: un bloque y un cable."
  }
 }

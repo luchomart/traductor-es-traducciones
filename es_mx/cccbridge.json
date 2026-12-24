@@ -1,10 +1,37 @@
 {
  "revisadas": {},
  "ia": {
+  "&o不具有外围设备": "&oNo tiene periféricos",
+  "CC:C Bridge配置": "Configuración de CC:C bridge",
+  "EMOTIONAL DAMAGE": "DAÑO EMOCIONAL",
+  "Funny RedRounters": "RedRounters rojos divertidos",
+  "Lua数": "Número Lua",
+  "Lua数 +": "Número Lua +",
+  "Lua数 -": "Número Lua -",
+  "Minecraft的五夜惊魂": "Five Nights at Minecraft",
+  "Sammy L. Koch": "Sammy L. Koch",
+  "§6可作为其他§o来源§r§6的§o目标§r§6。§e电脑§6可通过此方式访问§e机械动力§6的各种信息。": "§6Puede servir como §oobjetivo§r§6 de otras §ofuentes§r§6. Las §ecomputadoras§6 pueden acceder a varios tipos de información de la §emecánica§6 de esta manera.",
+  "§6可将文本通过§e显示连接器§6将文本复制给其他§o目标§r§6。\n\n§7指示灯闪烁时\n §6将当前缓存的文本发送给§o目标§r§6。\n§7分辨率变化时\n §6向相连的所有§e电脑§6发送§o事件§r§6。": "§6Puede copiar texto a otros §eobjetivos§6 a través de un §oconector de visualización§r§6.\n\nCuando el §7indicador parpadea,\n§6enviará el texto almacenado en caché actual al §oobjetivo§r§6.\nCuando la §7resolución cambia,\n§6enviará un §eevento§6 a todas las §ocomputadoras§r§6 conectadas.",
+  "§6可用§e电脑§6改变其面部表情和肢体位置。\n\n§7向其推送数据时\n §6将缓存的§o旋转数据§r§6作用于§e机械人偶§6。": "§6Se puede usar §euna computadora§6 para cambiar sus expresiones faciales y la posición de sus extremidades.\n\n§7Cuando se le envían datos,\n§6aplicará los datos de rotación §oalmacenados en caché§r§6 al §eautómata§6.",
+  "§6可通过§o红石API§r§6控制§e红石§6信号。": "§6Se puede controlar la señal de §oredstone§r§6 a través de la API de §eredstone§6.",
+  "§6提供了选择数值的接口。可被§e电脑§6读取、控制、操纵。": "§6Proporciona una interfaz para seleccionar valores. Puede ser leído, controlado y manipulado por una §ecomputadora§6.",
+  "§8按住[{0}Shift§8]可查看详情": "§8Mantén presionado [{0}Shift§8] para ver los detalles",
+  "保存配置": "Guardar configuración",
+  "光源闪烁": "Parpadeo de la fuente de luz",
+  "关闭": "Cerrar.",
+  "外围设备 v{0}": "Periférico v{0}",
+  "外围设备（CC:C Bridge）": "Periféricos (CC:C Bridge)",
+  "已保存的配置": "Configuración guardada",
+  "很普通的机械人偶，肯定不会出问题的！": "Un robot animatrónico bastante normal, ¡seguramente no habrá problemas!",
   "机械人偶": "Bloque animatrónico",
   "来源方块": "Bloque de origen",
+  "来自电脑的数据": "Datos de la computadora",
   "滚轮面板": "Panel de desplazamiento",
+  "滚轮面板：解锁": "Panel de desplazamiento: Desbloquear",
+  "滚轮面板：锁定": "Panel de desplazamiento: Bloquear",
   "目标方块": "Bloque de destino",
-  "红石路由方块": "Bloque enrutador de redstone"
+  "红石路由方块": "Bloque enrutador de redstone",
+  "红石路由方块和机械人偶的光屏会不会在暗处闪烁。": "¿El bloque de enrutador de redstone y la pantalla del robot animatrónico parpadearán en la oscuridad?",
+  "造出一个会有情感波动的朋友": "Crea un amigo que tenga cambios emocionales."
  }
 }

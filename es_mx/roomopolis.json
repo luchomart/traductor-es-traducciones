@@ -1,0 +1,20 @@
+{
+ "revisadas": {},
+ "ia": {
+  "INTERCONNECTED_WALL_REMOVING_KEY": "LLAVE_pARA_ELIMINAR_PAREDES_INTERCONECTADAS",
+  "中型空间钥匙": "Llave de espacio mediano",
+  "仅能用于方块侧面！": "¡Solo se puede usar en los lados del bloque!",
+  "区域内有阻挡物！": "¡El área contiene obstrucciones!",
+  "大型空间钥匙": "Llave de espacio grande",
+  "小型空间钥匙": "Llave de espacio pequeño",
+  "微型空间钥匙": "Llave de espacio diminuto",
+  "无效放置": "Ubicación inválida",
+  "没有足够的方块使用该钥匙！": "¡No hay suficientes bloques para usar esta llave!",
+  "空间壁方块": "Bloque de pared de espacio",
+  "空间样板已放置": "La plantilla de espacio ha sido colocada",
+  "空间锁方块": "Bloque de llave de espacio",
+  "缺失方块": "Faltan bloques",
+  "这个结构太大了，无法放置在这里！": "¡Esta estructura es demasiado grande para ser colocada aquí!",
+  "这把钥匙需要与%s进行交互！": "¡Esta llave necesita interactuar con %s!"
+ }
+}

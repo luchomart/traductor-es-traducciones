@@ -1,8 +1,14 @@
 {
  "revisadas": {},
  "ia": {
+  "Create: AE Generator": "Configurador de Create: AE generator",
+  "Create: AE Generator配置器": "Configurador de Create: AE generator",
   "动能接收器": "Receptor cinético",
+  "动能接收器配置": "Configuración del receptor cinético",
   "定子": "Estator",
+  "应力发生器状态：": "Estado del generador de estrés:",
+  "应力影响：": "Impacto del estrés:",
+  "能源产出：": "Producción de energía:",
   "铜线圈": "Bobina de cobre"
  }
 }

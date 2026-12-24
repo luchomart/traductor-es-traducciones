@@ -1,7 +1,13 @@
 {
  "revisadas": {},
  "ia": {
+  "§6§l陶瓷剪刀耐久度": "§6§lDurabilidad de las tijeras de cerámica",
+  "§7§o0：禁用耐久度": "§7§o0: Desactiva la durabilidad",
+  "§7§o最小：0；最大：10000": "§7§oMínimo: 0; Máximo: 10000",
+  "§7§o默认：179": "§7§oPredeterminado: 179",
+  "设置陶瓷剪刀最大耐久度": "Establece la durabilidad máxima de las tijeras de cerámica",
   "陶瓷剪刀": "Tijeras de cerámica",
+  "陶瓷剪刀耐久度": "Durabilidad de las tijeras de cerámica",
   "陶瓷剪刀部件": "Parte de las tijeras de cerámica",
   "黏土剪刀部件": "Parte de las tijeras de arcilla"
  }

@@ -3,6 +3,8 @@
  "ia": {
   "Cannot pull item entities lying above it.": "No puede extraer entidades de ítems que estén sobre él.",
   "Cannot pull items from inventories above it.": "No puede extraer ítems de inventarios que estén encima.",
-  "Wooden Hopper": "Tolva de madera"
+  "Wooden Hopper": "Tolva de madera",
+  "§7§o默认：true": "§7§oPredeterminado: verdadero",
+  "木漏斗": "Embudo de madera"
  }
 }

@@ -12,6 +12,9 @@
   "64k ME化学品存储元件": "Celda de almacenamiento químico ME de 64k",
   "64k便携化学品元件": "Celda química ME portátil de 64k",
   "ME化学品元件外壳": "Carcasa de celda química ME",
-  "化学品P2P通道": "Túnel químico P2P"
+  "QIO频率（%s）": "Frecuencia QIO (%s)",
+  "化学品": "Químico",
+  "化学品P2P通道": "Túnel químico P2P",
+  "应用能源：通用机械附属": "Aplicaciones Mecánicas: Componentes Generales"
  }
 }

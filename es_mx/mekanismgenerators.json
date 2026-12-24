@@ -1,6 +1,9 @@
 {
  "revisadas": {},
  "ia": {
+  "液态氘": "Deuterio líquido",
+  "液态氘氚燃料": "Combustible de fusión de deuterio y tritio",
+  "液态氚": "Tritio líquido",
   "聚变反应堆控制器": "Controlador de reactor de fusión",
   "聚变反应堆框架": "Marco de reactor de fusión",
   "聚变反应堆逻辑适配器": "Adaptador lógico de reactor de fusión"

@@ -1,0 +1,15 @@
+{
+ "revisadas": {},
+ "ia": {
+  "封禁塔": "Pilar de interdicción",
+  "所有者：%s": "Propietario: %s",
+  "收获塔": "Pilar recolector",
+  "灌注塔": "Pilar de infusión",
+  "玩家过滤卡": "Filtro de jugadores",
+  "生物过滤卡": "Filtro de criaturas",
+  "禁绝卡": "Filtro de anulación",
+  "药水过滤卡": "Filtro de pociones",
+  "通用": "General",
+  "驱逐塔": "Pilar de expulsión"
+ }
+}

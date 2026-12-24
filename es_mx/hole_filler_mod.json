@@ -1,0 +1,25 @@
+{
+ "revisadas": {},
+ "ia": {
+  "催化剂I": "Catalizador I",
+  "催化剂II": "Catalizador II",
+  "催化剂III": "Catalizador III",
+  "区域保护方块": "Bloque de protección de área",
+  "发光块": "Bloque luminoso",
+  "填充核心": "Núcleo de relleno",
+  "填洞包": "Paquete de relleno",
+  "填洞块（智能型）": "Bloque de relleno de huecos (inteligente)",
+  "填洞块（选择型）": "Bloque de relleno de huecos (selectivo)",
+  "填洞球": "Esfera de relleno de huecos",
+  "填洞球 - 光": "Esfera de relleno de huecos - luminosa",
+  "填洞球 - 智能型": "Esfera de relleno de huecos (inteligente)",
+  "填洞球 - 暗": "Esfera de relleno de huecos - oscura",
+  "填洞球 - 水": "Esfera de relleno de huecos - agua",
+  "填洞球 - 熔岩": "Esfera de relleno de huecos - lava",
+  "填洞球 - 片": "Esfera de relleno de huecos - porción",
+  "填洞球 - 选择型": "Esfera de relleno de huecos (selectiva)",
+  "容器同步器": "Sincronizador de inventario",
+  "渐固方块": "Bloque de endurecimiento",
+  "造洞球": "Esfera de creación de huecos"
+ }
+}

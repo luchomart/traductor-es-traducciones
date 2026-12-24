@@ -1,7 +1,9 @@
 {
  "revisadas": {},
  "ia": {
+  "发现错误的配方%s，查看日志以获取详细信息": "Se detectó una receta inválida %s, consulta el registro para obtener más detalles",
   "工作站": "Estación de trabajo",
-  "工作站台阶": "Losas de estación de trabajo"
+  "工作站台阶": "Losas de estación de trabajo",
+  "清空合成方格": "Vaciar la cuadrícula de elaboración"
  }
 }

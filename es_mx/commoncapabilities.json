@@ -1,6 +1,14 @@
 {
  "revisadas": {},
  "ia": {
-  "扳手": "Llave inglesa"
+  "%s配置": "Configuración %s",
+  "可命名的世界": "Mundo con nombre",
+  "工作机器": "Máquina de trabajo",
+  "扳手": "Llave inglesa",
+  "流体": "Fluido",
+  "温度": "Temperatura",
+  "物品": "Equipo",
+  "物品栏状态": "Estado del inventario",
+  "能量": "Energía"
  }
 }

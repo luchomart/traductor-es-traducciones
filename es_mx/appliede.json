@@ -1,13 +1,32 @@
 {
  "revisadas": {},
  "ia": {
+  "AE2配方映射器": "Mapeador de recetas AE2",
+  "AppliedE": "AppliedE",
+  "EMC": "EMC",
+  "EMC^%s": "EMC^%s",
   "EMC占位物品": "Artículo de EMC de marcador de posición",
   "ME转化接口": "Interfaz de conversión ME",
   "ME转化模块": "Módulo de conversión ME",
   "ME转化终端": "Terminal de conversión ME",
   "ME转化输入总线": "Bus de entrada de conversión ME",
   "ME转化输出总线": "Bus de salida de conversión ME",
+  "P2P通道映射器": "Mapeador de túnel P2P",
+  "Shift+左键点击：存入物品": "Shift + clic izquierdo: almacenar objeto",
+  "Shift+左键点击：转化物品": "Shift + clic izquierdo: convertir objeto",
+  "习得库存中所有可转化物品的知识": "Aprender el conocimiento de todos los objetos convertibles en el inventario",
+  "伪装板映射器": "Mapeador de fachada",
+  "可由EMC转化而得（Shift+左键点击/滚动滚轮）": "Se puede obtener mediante la conversión de EMC (Shift + clic izquierdo / rueda del ratón)",
+  "已经了解！": "¡Ya aprendido!",
+  "已经遗忘！": "¡Ya olvidado!",
+  "库存物品处理器": "Procesador de objetos del inventario",
+  "所有者：%s": "Propietario: %s",
   "无线转化终端": "Terminal de conversión ME inalámbrico",
-  "炼金精通卡": "Tarjeta de maestría en alquimia"
+  "是否确认？": "¿Estás seguro?",
+  "未安装%s。": "%s no está instalado.",
+  "点击切换至存储模式。": "Haz clic para cambiar al modo de almacenamiento.",
+  "点击切换至转化模式。": "Haz clic para cambiar al modo de conversión.",
+  "炼金精通卡": "Tarjeta de maestría en alquimia",
+  "转化终端": "Terminal de conversión"
  }
 }

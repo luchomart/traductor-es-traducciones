@@ -1,7 +1,10 @@
 {
  "revisadas": {},
  "ia": {
+  "AE2输入输出卡": "Tarjeta de importación/exportación AE2",
+  "白名单": "Lista blanca",
   "输入卡": "Tarjeta de importación",
-  "输出卡": "Tarjeta de exportación"
+  "输出卡": "Tarjeta de exportación",
+  "黑名单": "Lista negra"
  }
 }

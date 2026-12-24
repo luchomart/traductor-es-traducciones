@@ -1,7 +1,33 @@
 {
  "revisadas": {},
  "ia": {
+  "丛林木绳桥": "Puente de jungla",
+  "丛林木绳梯": "Escalera de cuerda de jungla",
+  "云杉木绳桥": "Puente de abeto",
+  "云杉木绳梯": "Escalera de cuerda de abeto",
+  "枪托": "Empuñadura del constructor de puentes",
+  "枪管": "Cañón",
+  "梯子钩": "Gancho de escalera",
+  "樱花木绳桥": "Puente de cerezo",
+  "樱花木绳梯": "Escalera de cuerda de cerezo",
+  "橡木绳桥": "Puente de roble",
+  "橡木绳梯": "Escalera de cuerda de roble",
+  "深色橡木绳桥": "Puente de roble oscuro",
+  "深色橡木绳梯": "Escalera de cuerda de roble oscuro",
+  "白桦木绳桥": "Puente de abedul",
+  "白桦木绳梯": "Escalera de cuerda de abedul",
+  "竹绳桥": "Puente de bambú",
+  "竹绳梯": "Escalera de cuerda de bambú",
+  "红树木绳桥": "Puente de mangle",
+  "红树木绳梯": "Escalera de cuerda de mangle",
+  "绯红木绳桥": "Puente de madera carmesí",
+  "绯红木绳梯": "Escalera de cuerda de madera carmesí",
+  "绳桥锚": "Ancla del puente",
   "绳梯": "Escalera con cuerda",
-  "绳索": "Cuerda"
+  "绳索": "Cuerda",
+  "诡异木绳桥": "Puente de madera retorcida",
+  "诡异木绳梯": "Escalera de cuerda de madera retorcida",
+  "金合欢绳桥": "Puente de acacia",
+  "金合欢绳梯": "Escalera de cuerda de acacia"
  }
 }

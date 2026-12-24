@@ -1,14 +1,28 @@
 {
  "revisadas": {},
  "ia": {
+  "V%s(%s)枪管 x%s": "V%s(%s) cañones x%s",
   "刺刀升级": "Mejora de la bayoneta de la pistola",
+  "副手持枪，主手使用此": "Sujeta la pistola en la mano secundaria, usa esta en la mano principal",
   "子弹形辣椒": "Chile en forma de bala",
   "子弹辣椒箭": "Flecha de chile",
+  "带刺刀辣椒弹手枪": "Pistola de chile con bayoneta",
+  "带刺刀辣椒弹排发枪": "Pistola de chile de disparo múltiple con bayoneta",
+  "带刺刀辣椒弹步枪": "Rifle de chile con bayoneta",
+  "快速装填 +%s": "Recarga rápida +%s",
   "枪械机构升级": "Mejora del mecanismo de la pistola",
   "枪管升级": "Mejora del cañón de la pistola",
+  "物品，即可升级枪械。": "Objeto, para mejorar el arma.",
   "袋装子弹形辣椒": "Saco de chiles en forma de bala",
   "辣椒弹": "Bala de chile",
+  "辣椒弹手枪": "Pistola de chile",
+  "辣椒弹排发枪": "Pistola de chile de disparo múltiple",
   "辣椒弹机枪": "Ametralladora de chile",
-  "辣椒弹枪": "Pistola de chile"
+  "辣椒弹枪": "Pistola de chile",
+  "辣椒弹枪：升级": "Pistola de chile: mejorar",
+  "辣椒弹枪：发射": "Pistola de chile: disparar",
+  "辣椒弹枪：装载": "Pistola de chile: recargar",
+  "辣椒弹步枪": "Rifle de chile",
+  "辣椒弹武器": "Armas de chile"
  }
 }

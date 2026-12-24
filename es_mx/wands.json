@@ -113,6 +113,10 @@
   "Wooden wand limit": "Límite de varitas de madera",
   "Wrong tool â€” Add %1$s to wand [%2$s]": "Herramienta incorrecta. Agrega %1$s a la varita [%2$s]",
   "You need 2 water buckets in the inventory": "Necesitas 2 cubetas de agua en el inventario.",
-  "You need a block or palette in the offhand": "Necesitas un bloque o paleta en la mano izquierda."
+  "You need a block or palette in the offhand": "Necesitas un bloque o paleta en la mano izquierda.",
+  "基础建筑手杖": "Varita de construcción básica",
+  "精英建筑手杖": "Varita de construcción de élite",
+  "终极建筑手杖": "Varita de construcción definitiva",
+  "高级建筑手杖": "Varita de construcción avanzada"
  }
 }

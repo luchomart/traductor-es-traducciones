@@ -1,7 +1,30 @@
 {
  "revisadas": {},
  "ia": {
+  "§6§l使用陶瓷桶抓鱼": "§6§l Permite obtener peces con el balde de cerámica.",
+  "§6§l使用陶瓷桶挤奶": "§6§lUsar el balde de cerámica para ordeñar",
+  "§6§l耐久": "§6§lDurabilidad",
+  "§6§l陶瓷桶破裂温度": "§6§l Temperatura a la que se rompe el cubo de cerámica",
+  "§7§o0：禁用耐久度": "§7§o0: Desactiva la durabilidad",
+  "§7§o最小：-10000；最大：10000": "§7§oMínimo: -10000; Máximo: 10000",
+  "§7§o最小：0；最大：10000": "§7§oMínimo: 0; Máximo: 10000",
+  "§7§o设置一个大于所有流体最高温的值以禁用此项": "§7§oEstablece un valor mayor que la temperatura más alta de cualquier fluido para desactivar esta opción.",
+  "§7§o默认：0": "§7§oPredeterminado: 0",
+  "§7§o默认：1000": "§7§oPredeterminado: 1000",
+  "§7§o默认：true": "§7§oPredeterminado: verdadero",
+  "为生物挤奶。": "Ordeñar animales.",
+  "会破坏陶瓷桶的流体": "Fluido que destruye el cubo de cerámica",
+  "使用陶瓷桶抓鱼": "Usar cubo de cerámica para pescar",
+  "使用陶瓷桶挤奶": "Usar el balde de cerámica para ordeñar",
+  "倒空流体时导致陶瓷桶": "Hace que el cubo de cerámica se rompa al vaciar el fluido",
+  "抓鱼。": "pescar?",
+  "是否可用陶瓷桶": "¿Se puede usar el cubo de cerámica para",
   "未烧制的黏土桶": "Cubo de arcilla sin cocer",
-  "陶瓷桶": "Cubo de cerámica"
+  "破裂的最低流体温度": "Temperatura mínima del fluido para que el cubo de cerámica se rompa",
+  "耐久度": "Durabilidad",
+  "设置陶瓷桶最大耐久度。": "Establece la durabilidad máxima del cubo de cerámica.",
+  "陶瓷桶": "Cubo de cerámica",
+  "陶瓷桶破裂温度": "Temperatura de ruptura del cubo de cerámica",
+  "陶瓷桶设置": "Configuración del balde de cerámica"
  }
 }

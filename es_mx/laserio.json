@@ -1,0 +1,33 @@
+{
+ "revisadas": {},
+ "ia": {
+  "化学品卡": "Tarjeta de químico",
+  "基础过滤器": "Filtro básico",
+  "提取": "Extraer",
+  "数据过滤器": "Filtro de datos NBT",
+  "未处理的逻辑芯片": "Chip lógico sin procesar",
+  "标签过滤器": "Filtro de etiquetas",
+  "模组过滤器": "Filtro de mod",
+  "流体卡": "Tarjeta de fluido",
+  "激光扳手": "Llave láser",
+  "激光节点": "Nodo láser",
+  "激光连接器": "Conector láser",
+  "物品卡": "Tarjeta de objeto",
+  "物流卡复制器": "Duplicador de tarjetas de logística",
+  "物流卡存储器": "Almacén de tarjetas de logística",
+  "物流卡超频器": "Acelerador de tarjeta de logística",
+  "白名单": "Lista blanca",
+  "红石卡": "Tarjeta de redstone",
+  "能量卡": "Tarjeta de energía",
+  "节点超频器": "Acelerador de nodo",
+  "计数过滤器": "Filtro de conteo",
+  "设置": "Ajustes",
+  "输入": "Entrada",
+  "输出": "Salida",
+  "过滤器：": "Filtro:",
+  "逻辑芯片": "Chip lógico",
+  "高级激光连接器": "Conector láser avanzado",
+  "黑名单": "Lista negra",
+  "默认": "Predeterminado"
+ }
+}

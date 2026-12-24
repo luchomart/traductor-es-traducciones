@@ -1,17 +1,29 @@
 {
  "revisadas": {},
  "ia": {
+  "%s之板": "Tabla de %s",
   "初始空岛构筑": "Construcción de isla flotante inicial",
+  "召唤一定数量的守卫者。以海晶灯增强则生成单个远古守卫者。": "Invoca un cierto número de guardianes. Si se mejora con una lámpara marina, se invoca un único guardián antiguo.",
   "奔流空岛构筑": "Construcción de isla flotante en cascada",
   "守卫者召唤": "Invocación del Guardián",
   "恼人空岛构筑": "Construcción de isla flotante molesta",
   "晶洞空岛构筑": "Construcción de isla flotante con geoda",
   "末地传送门空岛构筑": "Construcción de isla flotante con portal al Fin",
   "村庄空岛构筑": "Construcción de isla flotante con aldea",
+  "构筑一个至高木村庄岛屿，并会生成若干村民。": "Construye una isla de la aldea de la cima y genera varios aldeanos.",
   "沉积": "Sedimentación",
   "深暗之域空岛构筑": "Construcción de isla flotante del Abismo",
   "烈焰空岛构筑": "Construcción de isla flotante llameante",
+  "生成一个带有末地传送门的岛屿。此仪式需要一整罐魔源。注意：此仪式的运作位置最好距其他方块至少14格。": "Genera una isla con un portal al Fin. Este ritual requiere un recipiente lleno de esencia. Nota: es mejor que la ubicación de este ritual esté a una distancia de al menos 14 bloques de otros bloques.",
+  "生成一个幽匿岛屿，并将该区域的生物群系转换为深暗之域。此仪式需要一整罐魔源。注意：此仪式的运作位置最好距其他方块至少14格。": "Genera una isla de la oscuridad y convierte el bioma de la zona en las profundidades oscuras. Este ritual requiere un recipiente lleno de esencia. Nota: es mejor que la ubicación de este ritual esté a una distancia de al menos 14 bloques de otros bloques.",
+  "生成一个形如紫晶洞的岛屿。此仪式需要一整罐魔源。注意：此仪式的运作位置最好距其他方块至少14格。": "Genera una isla con forma de geoda. Este ritual requiere un recipiente lleno de esencia. Nota: es mejor que la ubicación de este ritual esté a una distancia de al menos 14 bloques de otros bloques.",
+  "生成一个长有奔流至高木树和甘蔗、带有珊瑚的岛屿。此仪式需要一整罐魔源。注意：此仪式的运作位置最好距其他方块至少14格。": "Genera una isla con árboles de la cima en cascada, caña de azúcar y coral. Este ritual requiere un recipiente lleno de esencia. Nota: es mejor que la ubicación de este ritual esté a una distancia de al menos 14 bloques de otros bloques.",
+  "生成一个长有恼人至高木树、魔源浆果、蘑菇且带有菌丝的岛屿，并将该区域的生物群系转换为蘑菇岛。此仪式需要一整罐魔源。注意：此仪式的运作位置最好距其他方块至少14格。": "Genera una isla con árboles de la cima molestos, arbusto de baya de fuente, hongos y micelio, y convierte el bioma de la zona en una isla de hongos. Este ritual requiere un recipiente lleno de esencia. Nota: es mejor que la ubicación de este ritual esté a una distancia de al menos 14 bloques de otros bloques.",
+  "生成一个长有烈焰至高木树、带有熔岩的岛屿，并将该区域的生物群系转换为至高木森林。此仪式需要一整罐魔源。注意：此仪式的运作位置最好距其他方块至少14格。": "Genera una isla con un árbol de la cima ardiente, lava y convierte el bioma de la zona en un bosque de la cima. Este ritual requiere un recipiente lleno de esencia. Nota: es mejor que la ubicación de este ritual esté a una distancia de al menos 14 bloques de otros bloques.",
+  "生成一个长有繁茂至高木树、苔藓、发光浆果、竹子的岛屿。并将该区域的生物群系转换为红树林沼泽。此仪式需要一整罐魔源。注意：此仪式的运作位置最好距其他方块至少14格。": "Genera una isla con árboles de la cima florecientes, musgo, bayas luminosas y bambú, y convierte el bioma de la zona en un pantano de manglares. Este ritual requiere un recipiente lleno de esencia. Nota: es mejor que la ubicación de este ritual esté a una distancia de al menos 14 bloques de otros bloques.",
   "繁茂空岛构筑": "Construcción de isla flotante floreciente",
+  "给予周围所有玩家魔力再生。": "Otorga regeneración de maná a todos los jugadores cercanos.",
+  "转化周围的四处水源，并在最后被吸收的水源处生成圆石。以深板岩增强则会生成深板岩。": "Transforma las cuatro fuentes de agua circundantes y genera grava en la última fuente de agua absorbida. Si se mejora con pizarra profunda, generará pizarra profunda.",
   "魔力再生": "Regeneración de maná"
  }
 }

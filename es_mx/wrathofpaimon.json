@@ -1,7 +1,26 @@
 {
  "revisadas": {},
  "ia": {
+  "使魔毒球": "Orbe de veneno del familiar",
   "召唤": "Invocación",
-  "绑定": "Enlazar"
+  "城堡侍从": "Espía del castillo",
+  "城堡侍从刷怪蛋": "Huevo de desove del espía del castillo",
+  "城堡生成结界": "Barrera de generación del castillo",
+  "城堡铁匠": "Herrero del castillo",
+  "巫师": "Mago",
+  "巫师放置标记": "Colocar marcador de mago",
+  "放置城堡密探": "Colocar espía del castillo",
+  "放置城堡铁匠": "Colocar herrero del castillo",
+  "施法": "Lanzamiento de hechizos",
+  "派蒙的裂隙琉璃": "Sello de grieta de Paimon",
+  "派蒙，西方恶魔": "Paimon, demonio occidental",
+  "灵魂": "Alma",
+  "空壳印戒": "Anillo vacío del familiar",
+  "绑定": "Enlazar",
+  "缚魂印戒": "Anillo de alma del familiar",
+  "诅咒之书": "Libro maldito",
+  "诅咒之书刷怪蛋": "Huevo de desove del libro maldito",
+  "诅咒之书区域（4 x 4 x 15）": "Zona del libro maldito (4 x 4 x 15)",
+  "飞蛾使魔": "Polilla familiar"
  }
 }

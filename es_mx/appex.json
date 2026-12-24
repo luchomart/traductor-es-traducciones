@@ -11,8 +11,14 @@
   "4k便携经验元件": "Celda de experiencia portátil ME de 4k",
   "64k ME经验存储元件": "Celda de almacenamiento de experiencia ME de 64k",
   "64k便携经验元件": "Celda de experiencia portátil ME de 64k",
+  "Applied Experienced": "Aplicado experto",
   "ME经验元件外壳": "Carcasa de celda de experiencia ME",
   "ME经验接收器": "Receptor de experiencia ME",
+  "取出：%s %s": "Extraer: %s %s",
+  "存入：%s %s": "Insertar: %s %s",
+  "已存储 %s": "Almacenado %s",
+  "已存储：%s XP": "Almacenado: %s XP",
+  "经验": "Experiencia",
   "经验P2P通道": "Túnel P2P de experiencia",
   "经验转换器": "Convertidor de experiencia"
  }

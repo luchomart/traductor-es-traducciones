@@ -1,0 +1,27 @@
+{
+ "revisadas": {},
+ "ia": {
+  "你现在已成为这个区块加载器的所有者！": "¡Ahora eres el propietario de este cargador de fragmentos!",
+  "加载完毕": "Carga completada",
+  "区块加载器": "Cargador de fragmentos",
+  "区块加载器屏幕": "Pantalla del cargador de fragmentos",
+  "区块加载地图已被此服务器禁用": "El mapa de carga de fragmentos ha sido desactivado por este servidor",
+  "单区块加载器": "Cargador de fragmentos simple",
+  "可以加载%1$dx%1$d个区块": "Puede cargar %1$dx%1$d fragmentos",
+  "可以加载一个区块": "Puede cargar un fragmento",
+  "右击加载": "Haz clic derecho para cargar",
+  "基础区块加载器": "Cargador de fragmentos básico",
+  "已加载": "Cargado",
+  "已加载的区块": "Fragmentos cargados",
+  "已加载的区块：": "Fragmentos cargados:",
+  "所有者：": "Propietario:",
+  "按住%s键以进行覆盖操作": "Mantén presionada la tecla %s para sobrescribir",
+  "未加载": "No cargado",
+  "未加载的区块": "Fragmentos no cargados",
+  "查看区块加载器": "Ver cargador de fragmentos",
+  "终极区块加载器": "Cargador de fragmentos definitivo",
+  "被其他玩家加载": "Cargado por otro jugador",
+  "请右键点击区块加载器以设置其所有者！": "¡Por favor, haz clic derecho en el cargador de fragmentos para establecer su propietario!",
+  "高级区块加载器": "Cargador de fragmentos avanzado"
+ }
+}

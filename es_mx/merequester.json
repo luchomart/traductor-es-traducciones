@@ -1,6 +1,8 @@
 {
  "revisadas": {},
  "ia": {
-  "ME Requester Config": "Configuración del solicitante ME"
+  "ME Requester Config": "Configuración del solicitante ME",
+  "ME请求器": "Solicitador ME",
+  "无线请求终端": "Terminal solicitador inalámbrico"
  }
 }

@@ -1,6 +1,10 @@
 {
  "revisadas": {},
  "ia": {
-  "充能站": "Estación de carga"
+  "充能站": "Estación de carga",
+  "充能装置": "Dispositivos de carga",
+  "剩余燃烧时间：%s秒": "Tiempo de combustión restante: %s segundos",
+  "未提供燃料": "No se ha proporcionado combustible",
+  "能量：%s/%s FE": "Energía: %s/%s FE"
  }
 }

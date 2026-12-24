@@ -30,6 +30,8 @@
   "MEGA深度流体存储磁盘外壳": "Carcasa de disco de fluidos MEGA",
   "MEGA深度物品存储磁盘外壳": "Carcasa de disco de ítems MEGA",
   "ME深度化学品存储磁盘外壳": "Carcasa de disco de almacenamiento químico ME",
-  "ME深度流体存储磁盘外壳": "Carcasa de disco de fluidos MEGA"
+  "ME深度流体存储磁盘外壳": "Carcasa de disco de fluidos MEGA",
+  "只有空深度存储磁盘驱动器可以拆解。": "Solo se pueden desmontar los discos de almacenamiento profundo vacíos.",
+  "未知深度存储磁盘驱动器“[%s]”": "Disco de almacenamiento profundo desconocido: \"%s\""
  }
 }

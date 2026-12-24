@@ -2,6 +2,7 @@
  "revisadas": {},
  "ia": {
   " * Use shift to skip to Light Mode": " * Usa shift para cambiar al Modo claro",
+  " * 按住Shift键点击以直接切换至浅色模式": " * Mantén presionada la tecla Shift y haz clic para cambiar directamente al modo claro",
   "A list of class:method strings (render methods) that the dark shader will not be applied to.\\nEach string consists of the class and the method (or any substring) to block the dark shader.\\nFor example, 'renderHunger' is sufficient to block 'net.minecraftforge.client.gui.overlay.ForgeGui:renderFood' (either will work)": "Una lista de cadenas clase:método (métodos de renderizado) a los que no se aplicará la apariencia oscura.\\nCada cadena consiste en la clase y el método (o cualquier subcadena) para bloquear la apariencia oscura.\\nPor ejemplo, 'renderHunger' es suficiente para bloquear 'net.minecraftforge.client.gui.overlay.ForgeGui:renderFood' (cualquiera de los dos funcionará)",
   "Dark Mode": "Modo oscuro",
   "Enabled": "Activado",
@@ -11,6 +12,26 @@
   "Perfect Dark": "Oscuridad perfecta",
   "Pixels away from the bottom of the GUI in the y axis": "Píxeles desde la parte inferior de la GUI en el eje y",
   "Pixels away from the left of the GUI in the x axis": "Píxeles desde la izquierda de la GUI en el eje x",
-  "Toasted Light Mode": "Modo claro tostado"
+  "Toasted Light Mode": "Modo claro tostado",
+  "“类:方法”格式的字符串列表，深色着色器不会作用于这些元素。\\n列表中的每条字符串均由类名和方法名（或任意子串）构成，用于阻止深色着色器的应用。\\n例如，‘renderHunger’便足以阻止深色着色器应用于‘net.minecraftforge.client.gui.overlay.ForgeGui:renderFood’（也就是说两种形式都能生效）": "Lista de cadenas en formato \"Clase:Método\", a las que el sombreado de modo oscuro no se aplicará. \\n Cada cadena en la lista consta del nombre de la clase y el nombre del método (o cualquier subcadena), y se utiliza para evitar la aplicación del sombreado de modo oscuro. \\n Por ejemplo, 'renderHunger' es suficiente para evitar que el sombreado de modo oscuro se aplique a 'net.minecraftforge.client.gui.overlay.ForgeGui:renderFood' (es decir, ambas formas funcionan).",
+  "主菜单按钮": "Botón de menú principal",
+  "全局深色模式客户端配置": "Configuración del cliente de modo oscuro global",
+  "启动设置": "Configuración de inicio",
+  "启用此配置时，游戏会在日志中每5秒输出一次深色着色器所应用的GUI渲染方法\\n输出格式为“类:方法”的字符串列表，例如“net.minecraftforge.client.gui.overlay.ForgeGui:renderFood”\\n此功能可用于协助查找需要加入黑名单的GUI渲染方法字符串。": "Cuando esta configuración está habilitada, el juego imprimirá cada 5 segundos en el registro los métodos de renderizado de la GUI a los que se aplica el sombreado de modo oscuro. \\n El formato de salida es una lista de cadenas en formato \"Clase:Método\", por ejemplo, \"net.minecraftforge.client.gui.overlay.ForgeGui:renderFood\". \\n Esta función se puede utilizar para ayudar a encontrar las cadenas de métodos de renderizado de la GUI que deben agregarse a la lista negra.",
+  "已启用": "Activado",
+  "按钮X轴位置": "Posición X del botón",
+  "按钮Y轴位置": "Posición Y del botón",
+  "暖光模式": "Modo luz cálida",
+  "柔暗模式": "Modo oscuro suave",
+  "浅色模式": "Modo claro",
+  "深色模式": "Modo oscuro",
+  "物品栏按钮": "Botón de inventario",
+  "着色器方法黑名单": "Lista negra de métodos de sombreado",
+  "纯黑模式": "Modo negro puro",
+  "编辑主菜单按钮位置": "Editar la posición del botón del menú principal",
+  "编辑物品栏按钮位置": "Editar la posición del botón de inventario",
+  "距GUI左侧的X轴像素距离": "Distancia en píxeles desde el lado izquierdo de la GUI",
+  "距GUI底部的Y轴像素距离": "Distancia en píxeles desde la parte inferior de la GUI",
+  "转储着色器方法": "Volcado de métodos de sombreado"
  }
 }
