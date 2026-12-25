@@ -11,6 +11,7 @@
   "- activated %s (%s): %s": "- %s activada (%s): %s",
   "Activated waystone %s for %d players": "Waystone %s activada para %d jugadores",
   "Activated waystone %s for %s": "Waystone %s activada para %s",
+  "Add \"GLOBAL\" to allow every player to create global waystones.": "Añade \"GLOBAL\" para permitir que cualquier jugador cree waystones globales.",
   "Added %d seconds to cooldown %s for %d players": "Se han añadido %d segundos al enfriamiento %s para %d jugadores",
   "Added %d seconds to cooldown %s for %s": "Se han añadido %d segundos al enfriamiento %s para %s",
   "Allow Global Waystones for Everyone": "Permitir piedras de memoria globales para todos",

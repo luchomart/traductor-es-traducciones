@@ -1,0 +1,31 @@
+{
+ "revisadas": {},
+ "ia": {
+  "\"%s\" was deleted": "Se ha eliminado \"%s\"",
+  "1 (Minimum)": "1 (Mínima)",
+  "10 (Maximum)": "10 (Máxima)",
+  "2 (Recommended)": "2 (Recomendada)",
+  "5 (Default)": "5 (Predeterminada)",
+  "Allow multiple running Worlds": "Permitir varios mundos en ejecución",
+  "Background Thread Priority": "Prioridad del hilo en segundo plano",
+  "Determines whether a toast gets shown when a world finishes saving.": "Determina si se muestra una notificación emergente cuando un mundo termina de guardarse.",
+  "Determines whether the time it took/takes to save the world gets displayed on toasts and the world list.": "Determina si el tiempo que tardó o tarda en guardarse el mundo se muestra en las notificaciones emergentes y en la lista de mundos.",
+  "FastQuit": "FastQuit",
+  "FastQuit done!": "¡FastQuit completado!",
+  "Finished saving \"%s\"": "Se ha terminado de guardar \"%s\"",
+  "General": "General",
+  "Mod Compatibility": "Compatibilidad de mods",
+  "Performance": "Rendimiento",
+  "Render \"Saving world\" Screen": "Mostrar pantalla de \"Guardando mundo\"",
+  "Return to the Title Screen while the world is still saving!": "¡Vuelve al menú principal mientras el mundo se sigue guardando!",
+  "Sets the thread priority of the server when saving worlds in the background.\nThis is done to improve client performance while saving, but will make the saving take longer over all.": "Establece la prioridad del hilo del servidor al guardar mundos en segundo plano.\nEsto se hace para mejorar el rendimiento del cliente durante el guardado, pero hará que tarde más en completarse.",
+  "Show Saving Time": "Mostrar tiempo de guardado",
+  "Show Toasts": "Mostrar notificaciones",
+  "This mod lets you return to the Title Screen early while your world is still saving in the background.": "Este mod te permite volver al menú principal antes de que termine de guardarse el mundo en segundo plano.",
+  "Toasts only": "Solo notificaciones emergentes",
+  "Waiting for \"%s\" to finish saving...": "Esperando a que termine de guardarse \"%s\"...",
+  "When playing on high render distance, quitting the world can still take a bit because the client-side chunk storage has to be cleared.\nBy enabling this setting the \"Saving world\" screen will be rendered.": "Al jugar con una distancia de renderizado alta, salir del mundo puede tardar un poco debido a que se debe vaciar el almacenamiento de chunks del cliente.\nAl activar este ajuste, se mostrará la pantalla de «Guardando mundo».",
+  "When this option is enabled, you can join a new world while the old one is still saving.\nThis is safe to do in vanilla Minecraft, but some mods may have issues when 2 servers run at the same time.": "Cuando esta opción está activada, puedes unirte a un mundo nuevo mientras el anterior aún se está guardando.\nEsto es seguro en Minecraft vainilla, pero algunos mods pueden tener problemas si hay 2 servidores ejecutándose al mismo tiempo.",
+  "§cThis option is disabled to avoid issues with the following mods:\n%s": "§cEsta opción está deshabilitada para evitar problemas con los siguientes mods:\n%s"
+ }
+}

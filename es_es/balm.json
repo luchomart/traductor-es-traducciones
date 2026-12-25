@@ -1,0 +1,16 @@
+{
+ "revisadas": {},
+ "ia": {
+  "Example Boolean": "Booleano de ejemplo",
+  "Example Enum": "Enumeración de ejemplo",
+  "Example Enum List": "Lista de enumeraciones de ejemplo",
+  "Example Float": "Flotante de ejemplo",
+  "Example Inner Field": "Campo interno de ejemplo",
+  "Example Int": "Entero de ejemplo",
+  "Example Int List": "Lista de enteros de ejemplo",
+  "Example Multiline String": "Hilo multilínea de ejemplo",
+  "Example Resource Location Set": "Conjunto de ubicaciones de recursos de ejemplo",
+  "Example String": "Hilo de ejemplo",
+  "Example String List": "Lista de hilos de ejemplo"
+ }
+}

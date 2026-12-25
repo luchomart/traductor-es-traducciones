@@ -1,0 +1,26 @@
+{
+ "revisadas": {},
+ "ia": {
+  "Damage Absorption": "Absorción de daño",
+  "Damage Trace Logging": "Registro de rastreo de daño",
+  "Damage after Reduction": "Daño tras reducción",
+  "Debug attacks on player": "Depurar ataques al jugador",
+  "Debug player attacks": "Depurar ataques del jugador",
+  "Explosion Damage": "Daño por explosión",
+  "Fire Damage": "Daño por fuego",
+  "Freezing Damage": "Daño por congelación",
+  "Full set grants immunity to: ": "El conjunto completo otorga inmunidad a: ",
+  "Grants immunity to: ": "Concede inmunidad a: ",
+  "L2DamageTracker Configuration": "Configuración de L2DamageTracker",
+  "L2DamageTracker Server Configuration": "Configuración del servidor de L2DamageTracker",
+  "Lightning Damage": "Daño por rayo",
+  "Magic Damage": "Daño mágico",
+  "Print damage trace tracked by damage tracker": "Imprimir el rastro de daño rastreado por el rastreador de daños",
+  "Projectile Strength": "Fuerza de proyectil",
+  "Regeneration Rate": "Tasa de regeneración",
+  "Save player attack damage trace to file under logs/damage_tracker/": "Guardar el rastro de daño de los ataques del jugador en un archivo en logs/damage_tracker/",
+  "Save player hurt damage trace to file under logs/damage_tracker/": "Guardar el rastro de daño recibido por el jugador en un archivo en logs/damage_tracker/",
+  "Weapon Crit Damage": "Daño crítico de arma",
+  "Weapon Crit Rate": "Probabilidad de crítico de arma"
+ }
+}

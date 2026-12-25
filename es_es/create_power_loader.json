@@ -1,0 +1,29 @@
+{
+ "revisadas": {},
+ "ia": {
+  "...but a longer range requires a higher rotation speed": "...pero un rango mayor requiere una velocidad de rotación más alta",
+  "1×1 Square": "Cuadrado de 1×1",
+  "3×3 Square": "Cuadrado de 3×3",
+  "5×5 Square": "Cuadrado de 5×5",
+  "Brass chunk loaders also work on contraptions": "Los cargadores de chunks de latón también funcionan en artefactos animados",
+  "Brass chunk loaders can attach to Train Stations": "Los cargadores de chunks de latón se pueden acoplar a las estaciones de tren",
+  "It does not work when the rotation speed is too slow": "No funciona si la velocidad de rotación es demasiado baja",
+  "Loading Chunks Around Moving Contraptions": "Carga de chunks alrededor de artefactos animados en movimiento",
+  "Place them next to Train Stations in the correct direction": "Colócalos junto a las estaciones de tren en la dirección correcta",
+  "Right-click a Ghast with an empty chunk loader to capture it": "Haz clic derecho en un ghast con un cargador de chunks vacío para capturarlo",
+  "The chunk loader gives comparator output when it is active": "El cargador de chunks emite una señal de comparador cuando está activo",
+  "The chunk loader keeps the current chunk loaded when given rotational power": "El cargador de chunks mantiene el chunk actual cargado cuando recibe poder de rotación",
+  "The chunk will stay loaded if power is restored during this delay": "El chunk permanecerá cargado si se restaura el poder durante este retraso",
+  "The chunks will stay loaded if power is restored during this delay": "Los chunks permanecerán cargados si se restaura el poder durante este retraso",
+  "They also function on stationary contraptions": "También funcionan en artefactos animados estáticos",
+  "They always load a 3×3 chunk area around the contraption": "Siempre cargan un área de 3×3 chunks alrededor del artefacto animado",
+  "They do not require rotational power, but are normally inactive": "No requieren poder de rotación, pero normalmente están inactivos",
+  "When a train arrives at the station, a 3×3 area around the chunk loader is loaded": "Cuando un tren llega a la estación, se carga un área de 3×3 alrededor del cargador de chunks",
+  "When assembled, they do not require rotational power to function": "Una vez ensamblados, no requieren poder de rotación para funcionar",
+  "When rotational power is lost, there is a short delay (configurable) before the chunk is unloaded": "Cuando se pierde el poder de rotación, hay un breve retraso (configurable) antes de que se descargue el chunk",
+  "When rotational power is lost, there is a short delay (configurable) before the chunks are unloaded": "Cuando se pierde el poder de rotación, hay un breve retraso (configurable) antes de que se descarguen los chunks",
+  "When the train leaves, the area is unloaded again": "Cuando el tren se marcha, el área se vuelve a descargar",
+  "With rotational power, the captured ghasts light up the portal cores...": "Con poder rotacional, los ghasts capturados iluminan los núcleos del portal...",
+  "You can configure the loaded range through the value panel...": "Puedes configurar el rango de carga mediante el panel de valores..."
+ }
+}

@@ -1,0 +1,22 @@
+{
+ "revisadas": {},
+ "ia": {
+  "%s needs your voxelsprout.com account for this. One sign-in covers every VoxelSprout mod.": "%s necesita tu cuenta de voxelsprout.com para esto. Un solo inicio de sesión sirve para todos los mods de VoxelSprout.",
+  "1. Open the sign-in page: it knows which request is yours.": "1. Abre la página de inicio de sesión: sabe qué solicitud es la tuya.",
+  "2. Check it shows these digits, then press Approve.": "2. Comprueba que muestra estos dígitos y pulsa Aprobar.",
+  "CHECK THESE DIGITS MATCH": "COMPRUEBA qUE ESTOS DÍGITOS COINCIDAN",
+  "Cancel": "Cancelar",
+  "Contacting VoxelSprout": "Contactando con VoxelSprout",
+  "Couldn't complete the sign-in securely. Try again.": "No se ha podido completar el inicio de sesión de forma segura. Inténtalo de nuevo.",
+  "Couldn't reach VoxelSprout. Check your connection and try again.": "No se ha podido conectar con VoxelSprout. Comprueba tu conexión e inténtalo de nuevo.",
+  "Open sign-in page": "Abrir página de inicio de sesión",
+  "Sign in to VoxelSprout": "Iniciar sesión en VoxelSprout",
+  "That sign-in was denied.": "Se ha denegado el inicio de sesión.",
+  "The code expired. Start again.": "El código ha caducado. Empieza de nuevo.",
+  "This %s version is too old to sign in. Update the mod.": "Esta versión de %s es demasiado antigua para iniciar sesión. Actualiza el mod.",
+  "Try again": "Reintentar",
+  "VoxelSprout refused the request. Try again later.": "VoxelSprout ha rechazado la solicitud. Inténtalo de nuevo más tarde.",
+  "VoxelSprout sent something unexpected. Try again.": "VoxelSprout ha enviado algo inesperado. Inténtalo de nuevo.",
+  "Waiting for approval": "Esperando aprobación"
+ }
+}

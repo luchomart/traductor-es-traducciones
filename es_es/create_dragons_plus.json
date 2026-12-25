@@ -256,6 +256,7 @@
   "Yellow Dye": "Tinte amarillo",
   "Yellow Dye Bucket": "Cubo de tinte amarillo",
   "Yellow Dye Buckets": "Cubos de tinte amarillo",
+  "_Deposits_ _contained fluid_ from your _held item_ into the _tank_ it is placed on, or _retreive_ stored _fluid_ from the _tank_ with _empty fluid containers_.": "_Deposita_ _el fluido contenido_ de tu _objeto en la mano_ en el _tanque_ sobre el que está colocado, o _extrae_ el _fluido_ almacenado del _tanque_ con _contenedores de fluidos vacíos_.",
   "_Deposits_ _contained fluid_ from your _held item_ into the _tank_ it is placed on. If the held item cannot be emptied, it _fills_ the item from the _tank_ instead.": "_Deposita_ _fluido contenido_ de tu _objeto sostenido_ en el _tanque_ donde está colocado. Si el objeto sostenido no puede vaciarse, _rellena_ el objeto desde el _tanque_ en su lugar.",
   "_Easily makes_ your _tank_ interactable with _fluid containers_.": "_Hace_ que tu _tanque_ sea interactivo con _contenedores de fluidos_.",
   "_Fills_ your _held fluid container_ from the _tank_ first. If it cannot be filled, contained fluid is _deposited_ into the _tank_ instead.": "_Llena_ tu _contenedor de fluidos sostenido_ del _tanque_ primero. Si no puede llenarse, el fluido contenido se _deposita_ en el _tanque_ en su lugar.",
