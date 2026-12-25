@@ -1,0 +1,24 @@
+{
+ "revisadas": {},
+ "ia": {
+  "Ask": "Preguntar",
+  "Every server asks again the next time you edit there.": "Cada servidor volverá a preguntar la próxima vez que edites allí.",
+  "Fly a free camera or walk while editing in single-player. Your own worlds never ask.": "Usa una cámara libre para volar o camina mientras editas en un jugador. Tus propios mundos nunca preguntan.",
+  "Fly anywhere. Your body stays where it is.": "Vuela a cualquier parte. Tu cuerpo se queda donde está.",
+  "Forget": "Olvidar",
+  "Forget all": "Olvidar todos",
+  "Forget every server": "Olvidar todos los servidores",
+  "Free camera": "Cámara libre",
+  "How do you want to move?": "¿Cómo quieres moverte?",
+  "In your own worlds": "En tus propios mundos",
+  "No servers yet": "Ningún servidor todavía",
+  "On a new server": "En un servidor nuevo",
+  "Remembered for this server. C switches while editing; the settings list every server under Free camera.": "Recordado para este servidor. C cambia entre modos al editar; la lista de ajustes muestra cada servidor en Cámara libre.",
+  "Servers": "Servidores",
+  "Some servers don't allow a free camera. Pick how you move around while editing on this server.": "Algunos servidores no permiten la cámara libre. Elige cómo quieres moverte mientras editas en este servidor.",
+  "Stay in your own body and walk as usual.": "Quédate en tu propio cuerpo y camina como siempre.",
+  "Walk": "Caminar",
+  "What happens the first time you edit on a server you haven't answered for: ask, or use one answer everywhere.": "Qué pasa la primera vez que editas en un servidor sobre el que no has respondido: preguntar o usar una respuesta para todo.",
+  "What you picked on each server. Forget one and it asks again next time. C switches while editing, which also updates this list.": "Lo que elegiste en cada servidor. Olvida uno y volverá a preguntar la próxima vez. C cambia de modo al editar, lo que también actualiza esta lista."
+ }
+}

@@ -1,0 +1,33 @@
+{
+ "revisadas": {},
+ "ia": {
+  "%1$s and %2$s more": "%1$s y %2$s más",
+  "%1$s blocks were left out because the server is on an older Minecraft that doesn't have them: %2$s.": "Se han omitido %1$s bloques porque el servidor utiliza una versión anterior de Minecraft que no los incluye: %2$s.",
+  "%s blocks were left out: the server's Minecraft version doesn't have them.": "Se han omitido %s bloques: la versión de Minecraft del servidor no los tiene.",
+  "%s entities didn't appear: the server's Axiom turned them down.": "%s entidades no han aparecido: el Axiom del servidor las ha rechazado.",
+  "%s item frames are left for you to hang: the server's Axiom doesn't keep which way they face.": "%s marcos quedaron por colocar: el Axiom del servidor no guarda hacia dónde están orientados.",
+  "%s item frames came without their item: the server's Axiom leaves it out.": "%s marcos llegaron sin su objeto: el Axiom del servidor los omite.",
+  "%s item frames face the wrong way: the server's Axiom doesn't keep which way they face.": "%s marcos están orientados hacia el lado incorrecto: el Axiom del servidor no guarda hacia dónde están orientados.",
+  "%s paintings show another picture: the server's Axiom leaves the picture out.": "%s cuadros muestran otra imagen: el Axiom del servidor omite la imagen.",
+  "/fill and /setblock": "/fill y /setblock",
+  "Axiom": "Axiom",
+  "Block contents (chest items, sign text) were left out: you can't run /data here.": "El contenido de los bloques (objetos de cofres, texto de carteles) se haomitido: no puedes ejecutar /data aquí.",
+  "Blocks like chests and signs were left out: the server's WorldEdit doesn't allow them, and you can't run /fill here.": "Se han omitido bloques como cofres y carteles: el WorldEdit del servidor no los permite y no puedes ejecutar /fill aquí.",
+  "Entities left out: %s. Item frames, paintings, armor stands, minecarts and boats go in with /summon, which you can't run here.": "Entidades omitidas: %s. Los marcos, cuadros, soportes para armaduras, vagonetas y botes se colocan con /summon, comando que no puedes ejecutar aquí.",
+  "Entities left out: %s. The game wouldn't place them here.": "Entidades omitidas: %s. El juego no ha podido colocarlas aquí.",
+  "Entities left out: %s. The server's Axiom doesn't let you place entities.": "Entidades omitidas: %s. El Axiom del servidor no te permite colocar entidades.",
+  "Entities left out: %s. They hold too much (a full chest minecart, say) to send as a command.": "Entidades omitidas: %s. Contienen demasiadas cosas (como una vagoneta con cofre llena) para enviarlas como comando.",
+  "Entities left out: %s. This version of the game doesn't have them.": "Entidades omitidas: %s. Esta versión del juego no las tiene.",
+  "Entities left out: %s. This way of pasting places blocks only, not item frames, paintings, armor stands, minecarts or boats.": "Entidades omitidas: %s. Este método de pegado solo coloca bloques, no marcos, cuadros, soportes para armaduras, vagonetas ni botes.",
+  "Some block contents were too big to send as a command and were left out.": "El contenido de algunos bloques era demasiado grande para enviarlo como comando y se ha omitido.",
+  "The %s entities the paste placed stay: the server's Axiom doesn't let you remove entities.": "Las %s entidades colocadas por la acción permanecen: el Axiom del servidor no te permite eliminar entidades.",
+  "The blocks sent through the Axiom mod didn't show up. Is Axiom allowed on this server?": "Los bloques enviados a través del mod Axiom no han aparecido. ¿Está permitido Axiom en este servidor?",
+  "The server disconnected you over a command too long for it. On this server, block contents that don't fit in a short command are left out from now on.": "El servidor te ha desconectado debido a un comando demasiado largo. A partir de ahora, en este servidor se omitirá el contenido de los bloques que no quepa en un comando corto.",
+  "The server disconnected you while blocks were going out as commands. On this server they now go at most %s per tick.": "El servidor te ha desconectado mientras se enviaban bloques como comandos. En este servidor ahora se envía como máximo %s por tic.",
+  "The server disconnected you while blocks were going out as commands. On this server they now go one every %s seconds.": "El servidor te ha desconectado mientras se enviaban bloques como comandos. En este servidor ahora se envía uno cada %s segundos.",
+  "Without operator status the server lets commands through at about one a second, so this is slow.": "Sin permisos de operador, el servidor procesa los comandos a un ritmo de aproximadamente uno por segundo, por lo que este proceso es lento.",
+  "WorldEdit": "WorldEdit",
+  "single-player, directly into the world": "un jugador, directamente en el mundo",
+  "the server (BuildPrint Policy)": "el servidor (política de BuildPrint)"
+ }
+}

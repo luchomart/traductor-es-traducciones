@@ -1,0 +1,11 @@
+{
+ "revisadas": {},
+ "ia": {
+  "Hollow": "Huecas",
+  "If enabled, leaves behind other leaves will be culled to improve performance. Hollow will aggressively cull faces, and Solid mode will enable fast solid block rendering of leaves behind other leaves.": "Si está activado, las hojas que estén detrás de otras hojas se ocultarán para mejorar el rendimiento. El modo huecas ocultará caras de forma agresiva y el modo sólidas activará el renderizado rápido de bloques sólidos para las hojas situadas detrás de otras.",
+  "Leaf Culling Mode": "Modo de ocultación de hojas",
+  "None": "Ninguno",
+  "Solid": "Sólidas",
+  "Solid Aggressive": "Sólidas agresivas"
+ }
+}

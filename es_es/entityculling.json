@@ -1,6 +1,7 @@
 {
  "revisadas": {},
  "ia": {
-  "When turned on, display entities without a bounding box will get assigned a default bounding box for culling purposes. This can improve performance for maps/servers that do not configure their display entities correctly, but can cause visual issues.": "Cuando está activado, a las entidades de visualización sin caja de colisión se les asignará una caja de colisión predeterminada para fines de eliminación. Esto puede mejorar el rendimiento en mapas o servidores que no configuran correctamente sus entidades de visualización, pero puede causar problemas visuales."
+  "When turned on, display entities without a bounding box will get assigned a default bounding box for culling purposes. This can improve performance for maps/servers that do not configure their display entities correctly, but can cause visual issues.": "Cuando está activado, a las entidades de visualización sin caja de colisión se les asignará una caja de colisión predeterminada para fines de eliminación. Esto puede mejorar el rendimiento en mapas o servidores que no configuran correctamente sus entidades de visualización, pero puede causar problemas visuales.",
+  "When turned on, leaves will be treated as solid for culling purposes. This can improve performance in forests, but also cause visual issues. Useful when setting 'See-Through Leaves' to Off, or using a bushy leaves resource pack.": "Cuando está activado, las hojas se tratarán como sólidas a efectos de ocultación. Esto puede mejorar el rendimiento en los bosques, pero también causar problemas visuales. Es útil cuando se desactiva \"Hojas transparentes\" o se utiliza un paquete de recursos de hojas frondosas."
  }
 }

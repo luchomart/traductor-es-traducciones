@@ -1,0 +1,23 @@
+{
+ "revisadas": {},
+ "ia": {
+  "Already done.": "Ya hecho.",
+  "Back to the list of topics": "Volver a la lista de temas",
+  "Click a topic to open it, a command to type it. Hover for details.": "Haz clic en un tema para abrirlo o en un comando para escribirlo. Pasa el ratón por encima para ver los detalles.",
+  "Click to type it.": "Haz clic para escribirlo.",
+  "Next ›": "Siguiente ›",
+  "Page %s": "Página %s",
+  "Run": "Ejecutar",
+  "Runs %s": "Ejecuta %s",
+  "Show the %s commands": "Mostrar los comandos de %s",
+  "That button no longer works. Buttons in chat last until you leave the world.": "Ese botón ya no funciona. Los botones del chat duran hasta que sales del mundo.",
+  "That didn't work. The game log has the details.": "Eso no ha funcionado. El registro del juego contiene los detalles.",
+  "There is no help topic \"%s\". Topics: %s.": "No hay ningún tema de ayuda llamado \"%s\". Temas: %s.",
+  "Turn off": "Desactivar",
+  "Turn on": "Activar",
+  "off": "desactivado",
+  "on": "activado",
+  "« All topics": "« Todos los temas",
+  "‹ Previous": "‹ Anterior"
+ }
+}

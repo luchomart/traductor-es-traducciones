@@ -1,0 +1,10 @@
+{
+ "revisadas": {},
+ "ia": {
+  "Apply": "Aplicar",
+  "Custom FPS Limit": "Límite de FPS personalizado",
+  "Enter a number of 1 or more.": "Introduce un número de 1 o más.",
+  "FPS Limit": "Límite de FPS",
+  "Type any number, minimum 1. 260 or more = unlimited.": "Escribe cualquier número, mínimo 1. 260 o más = ilimitado."
+ }
+}

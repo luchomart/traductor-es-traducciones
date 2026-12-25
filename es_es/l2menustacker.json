@@ -1,0 +1,11 @@
+{
+ "revisadas": {},
+ "ia": {
+  "L2 Menu Stacker": "L2 Menu Stacker",
+  "L2 Menu Stacker Configuration": "Configuración de L2 Menu Stacker",
+  "L2 Menu Stacker Server Configuration": "Configuración del servidor de L2 Menu Stacker",
+  "Right click in GUI to open": "Haz clic derecho en la interfaz para abrir",
+  "Safe Mode for menu stacking": "Modo seguro para apilar menús",
+  "When enabled, some modded container will be skipped when exiting": "Cuando está activado, se omitirán algunos contenedores con mods al salir"
+ }
+}

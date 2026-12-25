@@ -42,6 +42,7 @@
   "In 1.21.2+, bundles use left-click to load, which can interfere with inventory actions. If playing on a 1.21.2+ server, enable this option.": "En 1.21.2+, los paquetes usan el clic izquierdo para cargar, lo que puede interferir con las acciones del inventario. Si juegas en un servidor 1.21.2+, activa esta opción.",
   "Initial pitch of the interaction sound.": "Tono inicial del sonido de interacción.",
   "Install Cloth Config API to access mod options.": "Instala Cloth Config API para acceder a las opciones del mod.",
+  "Invalid resource location": "Localización de recurso no válida",
   "Item-matching operations will always match items with the same type.": "Las operaciones de coincidencia de objetos siempre coincidirán con objetos del mismo tipo.",
   "Items with any of the tags in this list will be matched by type only.": "Los objetos con cualquiera de las etiquetas de esta lista solo se emparejarán por tipo.",
   "Left-click a slot to ignore it.": "Haz clic izquierdo en una ranura para ignorarla.",

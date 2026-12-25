@@ -1,0 +1,12 @@
+{
+ "revisadas": {},
+ "ia": {
+  "%s %s to reveal contents": "%s %s para ver el contenido",
+  "Hold": "Mantén",
+  "Item Interactions": "Interacciones de objetos",
+  "Press": "pulsa",
+  "Toggle Carried Item Tooltips": "Alternar descripciones de objetos transportados",
+  "Toggle Selected Item Tooltips": "Alternar descripciones del objeto seleccionado",
+  "Toggle Visual Item Contents": "Alternar contenido visual del objeto"
+ }
+}

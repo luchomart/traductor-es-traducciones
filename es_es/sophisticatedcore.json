@@ -3,20 +3,32 @@
  "ia": {
   "%s / %s xp levels %s": "%s / %s niveles de xp %s",
   "%s xp levels %s": "%s niveles de xp %s",
+  "Below Upgrade Tabs": "Debajo de las pestañas de mejora",
+  "Below Upgrades": "Debajo de las mejoras",
+  "Client": "Cliente",
+  "Common": "Común",
+  "Enabled Mod Items": "Objetos del mod habilitados",
   "Ender Linker": "Vinculador de ender",
+  "Hidden": "Oculto",
   "Linked": "Vinculado",
   "Linked Storage Endpoint: %s": "Punto final de almacenamiento vinculado: %s",
   "Linked Storage Group: %s": "Grupo de almacenamiento vinculado: %s",
   "Linked to: %s": "Vinculado a: %s",
   "Linked when crafted": "Vinculado al craftear",
   "Main Linked": "Vinculado principal",
+  "Mouse Tweaks Scroll Control": "Control de desplazamiento de Mouse Tweaks",
+  "Open expanded output list with search": "Abrir lista de salida ampliada con búsqueda",
+  "Play Button Sound": "Reproducir sonido de botón",
+  "Prefilled with all supported items. Change |true to |false to disable one.\nFormat: item_id|true_or_false\nExample: sophisticatedbackpacks:smelting_upgrade|true": "Precargado con todos los objetos compatibles. Cambia |true por |false para deshabilitar uno.\nFormato: item_id|true_or_false\nEjemplo: sophisticatedbackpacks:smelting_upgrade|true",
   "Right-click a compatible storage or craft with one": "Haz clic derecho en un almacenamiento compatible o craftea con uno",
   "Right-click or craft with an unlinked compatible storage to add it": "Haz clic derecho o craftea con un almacenamiento compatible sin vincular para añadirlo",
   "Sophisticated Core": "Núcleo de Sophisticated",
   "Sophisticated Mods": "Mods de Sophisticated",
+  "Sort Buttons Position": "Posición de los botones de ordenación",
   "Storage cannot be linked": "El almacenamiento no se puede vincular",
   "Storage has contents": "El almacenamiento contiene objetos",
   "Storage is already linked": "El almacenamiento ya está vinculado",
-  "Storage is incompatible with this linked storage group": "El almacenamiento es incompatible con este grupo de almacenamiento vinculado"
+  "Storage is incompatible with this linked storage group": "El almacenamiento es incompatible con este grupo de almacenamiento vinculado",
+  "Title Line Right": "A la derecha de la línea de título"
  }
 }

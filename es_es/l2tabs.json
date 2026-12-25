@@ -1,0 +1,26 @@
+{
+ "revisadas": {},
+ "ia": {
+  "Addition: %s": "Suma: %s",
+  "Attribute display": "Visualización de atributos",
+  "Attributes": "Atributos",
+  "Base value: %s": "Valor base: %s",
+  "COMMON: Show only common attributes and L2 attributes\nALL: Show all attributes in attribute type, similar to Apothic Attributes\nALL_EXCEPT_UNCHANGED: Show all, but hide attributes that are unchanged\nAllowed Values: COMMON, ALL, ALL_EXCEPT_UNCHANGED": "COMMON: Muestra solo los atributos comunes y de L2\nALL: Muestra todos los atributos del tipo de atributo, similar a Apothic Attributes\nALL_EXCEPT_UNCHANGED: Muestra todos, pero oculta los atributos que no han cambiado\nValores permitidos: COMMON, ALL, ALL_EXCEPT_UNCHANGED",
+  "Curios": "Curios",
+  "Hidden Tabs": "Pestañas ocultas",
+  "Intrinsic Value: %s": "Valor intrínseco: %s",
+  "Inventory": "Inventario",
+  "L2Tabs Client Configuration": "Configuración del cliente de L2Tabs",
+  "L2Tabs Configuration": "Configuración de L2Tabs",
+  "List of tabs to hide\nExample: \"attribute\" for attribute tab\nExample: \"curios\" for curios tab\nExample: \"pandora\" for pandora tab": "Lista de pestañas a ocultar\nEjemplo: \"attribute\" para la pestaña de atributos\nEjemplo: \"curios\" para la pestaña de curios\nEjemplo: \"pandora\" para la pestaña de pandora",
+  "Multiply Base: %s": "Multiplicar base: %s",
+  "Multiply total: %s": "Multiplicar total: %s",
+  "Number of attribute lines per page": "Número de líneas de atributos por página",
+  "Press Shift to show details": "Pulsa Mayús para ver los detalles",
+  "Range: 1 ~ 100": "Rango: 1 ~ 100",
+  "Redirect Inventory Tab to Curios Inventory": "Redirigir pestaña de inventario al inventario de Curios",
+  "Show inventory tabs": "Mostrar pestañas de inventario",
+  "Show inventory tabs only in curio page.\nOnly works when showTabs is true and curio is installed.\nFor users who have other tabs conflicting with this mod": "Muestra las pestañas de inventario solo en la página de curios.\nSolo funciona cuando showTabs está activado y Curios está instalado.\nPara usuarios que tengan otras pestañas que entren en conflicto con este mod",
+  "Tabs with curios only": "Pestañas solo con curios"
+ }
+}
