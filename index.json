@@ -7371,6 +7371,11 @@
    "revisadas": 0,
    "ia": 17
   },
+  "es_es/epicfight.json": {
+   "hash": "55f8b2c25164f912",
+   "revisadas": 0,
+   "ia": 560
+  },
   "es_es/epitaphs.json": {
    "hash": "fb30e628e969a00a",
    "revisadas": 0,
@@ -8480,6 +8485,21 @@
    "hash": "ade3605423081426",
    "revisadas": 0,
    "ia": 14
+  },
+  "es_es/kessra_labor.json": {
+   "hash": "fc32fc32373b40cb",
+   "revisadas": 0,
+   "ia": 27
+  },
+  "es_es/kessra_outlands.json": {
+   "hash": "b11c7e290b4b2e49",
+   "revisadas": 0,
+   "ia": 60
+  },
+  "es_es/kessra_patrol.json": {
+   "hash": "861e23e5337f98bf",
+   "revisadas": 0,
+   "ia": 67
   },
   "es_es/keybindbundles.json": {
    "hash": "c741b337bb31d2d3",
@@ -10476,6 +10496,21 @@
    "revisadas": 0,
    "ia": 270
   },
+  "es_es/swr.json": {
+   "hash": "3a4a68068b9894cc",
+   "revisadas": 0,
+   "ia": 4602
+  },
+  "es_es/swr_easynpc.json": {
+   "hash": "27bf58ee3ced6a6d",
+   "revisadas": 0,
+   "ia": 21
+  },
+  "es_es/swr_vehicles.json": {
+   "hash": "c79e9c09756665cc",
+   "revisadas": 0,
+   "ia": 1033
+  },
   "es_es/tacz.json": {
    "hash": "1393469d504bec84",
    "revisadas": 0,
@@ -11050,6 +11085,11 @@
    "hash": "4d0c44df65c69da1",
    "revisadas": 0,
    "ia": 92
+  },
+  "es_es/wom.json": {
+   "hash": "c8f46565c2504eb2",
+   "revisadas": 0,
+   "ia": 329
   },
   "es_es/wope.json": {
    "hash": "cabbdb8c162d8a3e",

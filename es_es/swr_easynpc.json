@@ -1,0 +1,26 @@
+{
+ "revisadas": {},
+ "ia": {
+  "Cancel": "Cancelar",
+  "Closes without saving.": "Cierra sin guardar.",
+  "Copied": "Copiado",
+  "Copies every setting of this NPC, to paste them on another one.": "Copia todos los ajustes de este NPC para pegarlos en otro.",
+  "Copy": "Copiar",
+  "Done": "Hecho",
+  "Done: %s": "Hecho: %s",
+  "Force & Lightsaber": "Fuerza y sable de luz",
+  "Force user": "Usuario de la Fuerza",
+  "Lightsaber fights, powers and saber locks of this NPC.": "Combates con sable de luz, poderes y bloqueos de sable de este NPC.",
+  "Nothing was copied yet": "Todavía no se ha copiado nada",
+  "Only the NPCs Humanoid and Humanoid Slim of Easy NPC can be Force users.": "Solo los NPC humanoide y humanoide delgado de Easy NPC pueden ser usuarios de la Fuerza.",
+  "Paste": "Pegar",
+  "Ready-made characters. An NPC without a lightsaber gets one.": "Personajes predefinidos. Un NPC sin sable de luz obtendrá uno.",
+  "Reset tab": "Restablecer pestaña",
+  "Right-click a humanoid Easy NPC to make it a Force user.": "Haz clic derecho en un NPC humanoide de Easy NPC para convertirlo en un usuario de la Fuerza.",
+  "Saves and closes.": "Guarda y cierra.",
+  "The default settings of this tab.": "Los ajustes predeterminados de esta pestaña.",
+  "The settings you copied from another NPC.": "Los ajustes que copiaste de otro NPC.",
+  "Training Holocron": "Holocrón de entrenamiento",
+  "You may not change this NPC.": "No tienes permiso para cambiar este NPC."
+ }
+}
